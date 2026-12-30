@@ -10,8 +10,8 @@ Sienna Studio runs as a single Cloudflare Worker (`app/`) serving both the stati
 | Edge Export API | `https://sienna.iglustar.io/api/*` | Same-origin Hono 4 Worker (`/api/export/:id`, `/api/palette`, `/api/og.svg`) |
 | Vanity Curl Alias | `https://sienna.iglustar.io/i/<app>` | `302` redirect to `/api/export/<app>` preserving `?h=&w=&p=` |
 | Agent Discovery | `https://sienna.iglustar.io/openapi.json` | OpenAPI 3.1 spec, `/llms.txt`, `/.well-known/mcp.json`, and read-only `POST /mcp` |
-| Repository | `github.com/eeschimosu/sienna` | Canonical source repository & release tarballs |
-| Homebrew Tap | `github.com/eeschimosu/homebrew-tap` | Unified Homebrew tap (`brew install eeschimosu/tap/sienna`) |
+| Repository | `github.com/eschimos/sienna` | Canonical source repository & release tarballs |
+| Homebrew Tap | `github.com/eschimos/homebrew-tap` | Unified Homebrew tap (`brew install eschimos/tap/sienna`) |
 
 ## Cloudflare Workers Configuration (`app/cloudflare.config.ts`)
 

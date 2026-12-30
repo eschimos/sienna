@@ -1,6 +1,6 @@
 /*
   Free and Pro: one price list and one section shared by every Iglustar site.
-  Source of truth: eeschimosu/sienna, app/src/suite-pro/. The other sites carry identical copies;
+  Source of truth: eschimos/sienna, app/src/suite-pro/. The other sites carry identical copies;
   change it here first, then copy it over.
 */
 export type SuiteApp =

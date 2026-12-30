@@ -534,7 +534,7 @@ private struct AboutPrivacySheet: View {
                         Link("Sienna Studio Web", destination: studioURL)
                             .foregroundStyle(store.accentDark.swiftUIColor)
                     }
-                    if let issuesURL = URL(string: "https://github.com/eeschimosu/sienna/issues") {
+                    if let issuesURL = URL(string: "https://github.com/eschimos/sienna/issues") {
                         Link("Support & Issues (GitHub)", destination: issuesURL)
                             .foregroundStyle(store.accentDark.swiftUIColor)
                     }

@@ -82,7 +82,7 @@ export function buildTryOn(
     `  ${kw}export const${RESET_SGR} ${ink}sienna = ${fn}grind${RESET_SGR}${ink}({ ground: ${str}"${palette.surfaces.bg}"${RESET_SGR}${ink}, accent: ${str}"${palette.accent.primary}"${RESET_SGR}${ink}, targets: ${num}30${RESET_SGR}${ink} });${RESET_SGR}`,
     "",
     `  ${accent}Undo:${RESET_SGR}    ${ink}curl -s ${origin}/reset${RESET_SGR}`,
-    `  ${accent}Keep it:${RESET_SGR} ${ink}brew install eeschimosu/tap/sienna && sienna install all${RESET_SGR}`,
+    `  ${accent}Keep it:${RESET_SGR} ${ink}brew install eschimos/tap/sienna && sienna install all${RESET_SGR}`,
     `  ${muted}No change? Your terminal ignores OSC colours. Studio: ${origin}/${RESET_SGR}`,
     "",
   ];

@@ -5,7 +5,7 @@ import StoreKit
 import SwiftUI
 
 /*
-  Pro. Every Iglustar app carries this same file; eeschimosu/linkmedic has the original.
+  Pro. Every Iglustar app carries this same file; eschimos/linkmedic has the original.
 
   iPhone, iPad and Apple TV buy Pro in the App Store. A Mac app from the website takes the licence
   key the website signs, and checks it here without a network. While the App Store does not sell the

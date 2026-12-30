@@ -2,8 +2,8 @@ import { SITE_HOST, SITE_URL } from "./lib/site";
 
 export const SITE_CONTENT = {
   brand: "Sienna",
-  repoUrl: "https://github.com/eeschimosu/sienna",
-  brewInstallCmd: "brew install eeschimosu/tap/sienna",
+  repoUrl: "https://github.com/eschimos/sienna",
+  brewInstallCmd: "brew install eschimos/tap/sienna",
   hero: {
     lineOne: "One pigment.",
     lineTwoPrefix: "Thirty ",
@@ -60,7 +60,7 @@ export const SITE_CONTENT = {
         title: "macOS and Linux CLI",
         detail:
           "Install via Homebrew tap with non-destructive .sienna.bak backups, auto-raw piped snippets, and doctor diagnostics.",
-        command: "brew install eeschimosu/tap/sienna && sienna install all",
+        command: "brew install eschimos/tap/sienna && sienna install all",
       },
       {
         id: "web",

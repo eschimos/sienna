@@ -239,7 +239,7 @@ export function buildMcpDiscovery(origin: string) {
       homepage: `${origin}/`,
       llms: `${origin}/llms.txt`,
       openapi: `${origin}/openapi.json`,
-      repository: "https://github.com/eeschimosu/sienna",
+      repository: "https://github.com/eschimos/sienna",
     },
     authentication: {
       type: "none",
@@ -292,7 +292,7 @@ export function buildOpenApiSpec(origin: string) {
       },
       contact: {
         name: "sienna",
-        url: "https://github.com/eeschimosu/sienna",
+        url: "https://github.com/eschimos/sienna",
       },
     },
     servers: [{ url: origin, description: "Sienna Studio Cloudflare Workers edge" }],
@@ -608,12 +608,12 @@ export function buildLlmsTxt(origin: string): string {
 ## Homebrew Tap (macOS & Linux)
 
 \`\`\`bash
-brew install eeschimosu/tap/sienna
+brew install eschimos/tap/sienna
 sienna install all
 \`\`\`
 
-- Repository: https://github.com/eeschimosu/sienna
-- Homebrew Tap: https://github.com/eeschimosu/homebrew-tap
+- Repository: https://github.com/eschimos/sienna
+- Homebrew Tap: https://github.com/eschimos/homebrew-tap
 - Live Studio: ${origin}/
 - Safe by design: dedicated theme files back up existing configs once to \`.sienna.bak\`; shared configs print clean raw snippets when piped (\`sienna preview delta >> ~/.gitconfig\`).
 

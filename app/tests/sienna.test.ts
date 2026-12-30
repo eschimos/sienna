@@ -271,7 +271,7 @@ describe("SEO/AEO & Agent-Ready Layer (OpenAPI 3.1, llms.txt, Streamable HTTP MC
     expect(res.status).toBe(200);
     expect(res.headers.get("Content-Type")).toContain("text/markdown");
     const text = await res.text();
-    expect(text).toContain("brew install eeschimosu/tap/sienna");
+    expect(text).toContain("brew install eschimos/tap/sienna");
     expect(text).toContain("/openapi.json");
     expect(text).toContain("/.well-known/mcp.json");
     expect(text).toContain("POST");

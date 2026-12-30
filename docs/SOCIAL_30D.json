@@ -1,8 +1,8 @@
 {
   "project": "Sienna",
-  "repo": "https://github.com/eeschimosu/sienna",
+  "repo": "https://github.com/eschimos/sienna",
   "site_url": "https://sienna.iglustar.io",
-  "install_cmd": "brew install eeschimosu/tap/sienna",
+  "install_cmd": "brew install eschimos/tap/sienna",
   "license": "MIT",
   "generated_for": [
     "ClipFoundry",
@@ -29,7 +29,7 @@
       "hook": "One 74-line JSON file generates every Sienna theme.",
       "copy": "palette.json holds the surfaces, accents, syntax colors and ANSI 0-15. A Python script compiles it into 30 targets: Ghostty, Neovim, Xcode, tmux, SwiftUI, CSS and 24 more. Nobody edits the outputs by hand.",
       "visual_asset": "Split-screen still: palette.json on the left, the themes/ directory tree on the right.",
-      "cta": "Read palette.json: https://github.com/eeschimosu/sienna/blob/main/palette.json"
+      "cta": "Read palette.json: https://github.com/eschimos/sienna/blob/main/palette.json"
     },
     {
       "day": 2,
@@ -58,7 +58,7 @@
       "hook": "A theme installer has no business editing your ~/.gitconfig.",
       "copy": "Sienna writes 7 dedicated theme files. The 13 shared configs (delta, fzf, lazygit...) are print-only: you get a snippet and decide where it goes. The 6 GUI apps get import instructions.",
       "visual_asset": "Terminal recording: `sienna list`, with the MODE column visible (write / snippet / manual).",
-      "cta": "brew install eeschimosu/tap/sienna && sienna list"
+      "cta": "brew install eschimos/tap/sienna && sienna list"
     },
     {
       "day": 4,
@@ -72,7 +72,7 @@
       "hook": "`sienna preview delta >> ~/.gitconfig` appends config and nothing else.",
       "copy": "In a terminal, preview prints a banner with mode, source and destination. When stdout is a pipe or a file, it drops the banner and ANSI codes. The check is one line of Bash: [[ ! -t 1 ]] && raw=1",
       "visual_asset": "Terminal recording: `sienna preview delta`, then `sienna preview delta | head -5`, showing the banner disappear.",
-      "cta": "CLI source: https://github.com/eeschimosu/sienna/blob/main/bin/sienna"
+      "cta": "CLI source: https://github.com/eschimos/sienna/blob/main/bin/sienna"
     },
     {
       "day": 5,
@@ -86,7 +86,7 @@
       "hook": "Terminal.app does not store its colors as hex.",
       "copy": "Each color in a .terminal profile is an NSKeyedArchiver blob inside an XML plist. Sienna's generator writes those archives, and CI decodes all 16 ANSI colors back to hex and compares them with palette.json.",
       "visual_asset": "Three-step still: hex value, the archived <data> block in Sienna.terminal, the decoded hex from verify.py.",
-      "cta": "Generator: https://github.com/eeschimosu/sienna/blob/main/scripts/build-themes.py"
+      "cta": "Generator: https://github.com/eschimos/sienna/blob/main/scripts/build-themes.py"
     },
     {
       "day": 6,
@@ -145,7 +145,7 @@
       "hook": "v1.1.0 of the Sienna CLI had a bug that could eat your edits.",
       "copy": "If you customized a theme after install, uninstall restored the old backup over it. Now uninstall compares the file with the shipped version first, and keeps it if you changed anything. The case is in the CLI tests.",
       "visual_asset": "Diff still of cmd_uninstall in bin/sienna, before and after the cmp check.",
-      "cta": "The test: https://github.com/eeschimosu/sienna/blob/main/scripts/test-cli.sh"
+      "cta": "The test: https://github.com/eschimos/sienna/blob/main/scripts/test-cli.sh"
     },
     {
       "day": 10,
@@ -188,7 +188,7 @@
       "hook": "The contrast tests run at the slider extremes, not just the defaults.",
       "copy": "Vitest checks all four presets plus both corners (24/15/3 and -24/-15/-4). Ink must stay above 7:1. The dark accent must stay above 4.5:1 on paper and under white button labels.",
       "visual_asset": "Code still: the `cases` array and the three assertions from sienna.test.ts.",
-      "cta": "Tests: https://github.com/eeschimosu/sienna/blob/main/app/tests/sienna.test.ts"
+      "cta": "Tests: https://github.com/eschimos/sienna/blob/main/app/tests/sienna.test.ts"
     },
     {
       "day": 13,
@@ -203,7 +203,7 @@
       "hook": "Removing framer-motion took a 125 kB chunk out of the Sienna site.",
       "copy": "The motion bundle was 124.87 kB minified, 40.68 kB gzipped. It was doing tab fades and small entrances. CSS keyframes do that now, and the tabs still fade in.",
       "visual_asset": "Two Vite build outputs side by side, with the motion chunk highlighted in the first.",
-      "cta": "The commit: https://github.com/eeschimosu/sienna/commit/d188749"
+      "cta": "The commit: https://github.com/eschimos/sienna/commit/d188749"
     },
     {
       "day": 14,
@@ -247,7 +247,7 @@
       "hook": "The Worker has to recognize the same color in seven notations.",
       "copy": "Hex, SwiftUI floats, ANSI RGB triples, Xcode float strings, rgba(), Chrome's JSON arrays and iTerm2 plist values. Terminal.app's archived colors are not covered, so that profile always has the standard shade.",
       "visual_asset": "Still: #D77757 in the center, its seven encodings around it, each labeled with the app.",
-      "cta": "patchConfigWithPalette: https://github.com/eeschimosu/sienna/blob/main/app/src/lib/color.ts"
+      "cta": "patchConfigWithPalette: https://github.com/eschimos/sienna/blob/main/app/src/lib/color.ts"
     },
     {
       "day": 17,
@@ -261,7 +261,7 @@
       "hook": "Replacing colors one at a time has a nasty failure mode.",
       "copy": "If A becomes B and a later rule turns B into C, the first color ends up wrong. Sienna builds one regex from all the source hex values and swaps them in a single pass through a map.",
       "visual_asset": "Diagram: chained replace giving the wrong color, single-pass map giving the right one.",
-      "cta": "Source: https://github.com/eeschimosu/sienna/blob/main/app/src/lib/color.ts"
+      "cta": "Source: https://github.com/eschimos/sienna/blob/main/app/src/lib/color.ts"
     },
     {
       "day": 18,
@@ -289,7 +289,7 @@
       "hook": "Theme your terminal's 16 ANSI colors and many tools follow for free.",
       "copy": "bat with --theme=ansi and onefetch both read them. In Sienna, bright red is the terracotta accent and bright white is the paper color, so apps that print bright white text on the default background hide it.",
       "visual_asset": "Screenshot: `sienna palette` above a bat file preview in Ghostty.",
-      "cta": "Full ANSI table: https://github.com/eeschimosu/sienna/blob/main/docs/PALETTE.md"
+      "cta": "Full ANSI table: https://github.com/eschimos/sienna/blob/main/docs/PALETTE.md"
     },
     {
       "day": 20,
@@ -304,7 +304,7 @@
       "hook": "CI rebuilds every theme and fails if a single byte differs.",
       "copy": "Regenerate all targets, run git diff --exit-code, then verify the plists, the VS Code package and version numbers. If someone hand-edits a theme file, the pull request goes red.",
       "visual_asset": "Still: the verify step from ci.yml next to a passing GitHub Actions run.",
-      "cta": "Workflow: https://github.com/eeschimosu/sienna/blob/main/.github/workflows/ci.yml"
+      "cta": "Workflow: https://github.com/eschimos/sienna/blob/main/.github/workflows/ci.yml"
     },
     {
       "day": 21,
@@ -318,7 +318,7 @@
       "hook": "A .vsix is a zip, and zips store timestamps.",
       "copy": "Build the same extension twice and the bytes can differ. Sienna's generator pins every entry to 2026-01-01, so rebuilding does not create a diff. verify.py also checks the theme inside the package against the JSON in the repo.",
       "visual_asset": "Terminal still: a zip listing of sienna-theme.vsix with identical dates on every row.",
-      "cta": "Build script: https://github.com/eeschimosu/sienna/blob/main/scripts/build-themes.py"
+      "cta": "Build script: https://github.com/eschimos/sienna/blob/main/scripts/build-themes.py"
     },
     {
       "day": 22,
@@ -347,7 +347,7 @@
       "hook": "The Sienna site also registers its tools in the browser.",
       "copy": "Where navigator.modelContext exists (WebMCP, still experimental), the page offers the same palette and export tools to an in-browser agent. Where it does not exist, nothing happens. Config data loads on demand.",
       "visual_asset": "Code still: the registerTool call from webmcp.ts.",
-      "cta": "Source: https://github.com/eeschimosu/sienna/blob/main/app/src/lib/webmcp.ts"
+      "cta": "Source: https://github.com/eschimos/sienna/blob/main/app/src/lib/webmcp.ts"
     },
     {
       "day": 24,
@@ -362,7 +362,7 @@
       "hook": "verify.py in Sienna blocks one specific SHA-256.",
       "copy": "It is the hash of the text \"Not Found\". Hash a release tarball that is not public yet and you can pin an error page in your Homebrew formula. The release script uses curl -f, so a 404 now stops it.",
       "visual_asset": "Code still: the forbidden hash check in verify.py and the curl -fsSL guard in release.sh.",
-      "cta": "release.sh: https://github.com/eeschimosu/sienna/blob/main/scripts/release.sh"
+      "cta": "release.sh: https://github.com/eschimos/sienna/blob/main/scripts/release.sh"
     },
     {
       "day": 25,
@@ -377,7 +377,7 @@
       "hook": "The Sienna repo includes a SwiftUI app for iPhone and iPad.",
       "copy": "Swift 6, iOS 18 and up. It has the same three sliders, a contrast view, tap-to-copy swatches and export through the share sheet. It makes no network requests. For now you build it from source.",
       "visual_asset": "Simulator capture: Studio tab, drag Terracotta hue, switch to Contrast.",
-      "cta": "Source: https://github.com/eeschimosu/sienna/tree/main/ios/SiennaStudio"
+      "cta": "Source: https://github.com/eschimos/sienna/tree/main/ios/SiennaStudio"
     },
     {
       "day": 26,
@@ -391,7 +391,7 @@
       "hook": "The contrast math exists twice in Sienna: TypeScript and Swift.",
       "copy": "The iOS app works offline, so it cannot ask the Worker. Both versions darken in the same 2-point steps. verify.py checks one shared Swift value, the dark sage, against palette.json. The rest still needs a check.",
       "visual_asset": "Split code still: ensureMinContrast in color.ts and in PaletteModel.swift.",
-      "cta": "Swift version: https://github.com/eeschimosu/sienna/blob/main/ios/SiennaStudio/Sources/PaletteModel.swift"
+      "cta": "Swift version: https://github.com/eschimos/sienna/blob/main/ios/SiennaStudio/Sources/PaletteModel.swift"
     },
     {
       "day": 27,
@@ -420,7 +420,7 @@
       "hook": "Moving a site to a new domain should not break people's curl commands.",
       "copy": "Sienna's old host answers GET with a 301 and keeps the path and query. Other methods get a 308, because a 301 can turn a POST into a GET, and /mcp only accepts POST.",
       "visual_asset": "Code still: the LEGACY_HOSTS middleware in app/worker/index.ts, status line highlighted.",
-      "cta": "Worker source: https://github.com/eeschimosu/sienna/blob/main/app/worker/index.ts"
+      "cta": "Worker source: https://github.com/eschimos/sienna/blob/main/app/worker/index.ts"
     },
     {
       "day": 29,
@@ -450,7 +450,7 @@
       "hook": "Zed is not one of Sienna's 30 targets yet.",
       "copy": "Adding a target means a generator in build-themes.py, one line in the CLI registry and one entry for the site. CI checks the rest. If you use Zed in daylight, that is a good first pull request.",
       "visual_asset": "Still: the 'Adding a New Integration' section of CONTRIBUTING.md.",
-      "cta": "Start here: https://github.com/eeschimosu/sienna/blob/main/CONTRIBUTING.md"
+      "cta": "Start here: https://github.com/eschimos/sienna/blob/main/CONTRIBUTING.md"
     }
   ],
   "video_scripts": [
@@ -493,7 +493,7 @@
           "on_screen_caption": "sienna.iglustar.io"
         }
       ],
-      "cta": "Read palette.json: https://github.com/eeschimosu/sienna",
+      "cta": "Read palette.json: https://github.com/eschimos/sienna",
       "hashtags": [
         "#opensource",
         "#terminal",
@@ -637,7 +637,7 @@
           "on_screen_caption": "kept: your edits"
         }
       ],
-      "cta": "See the fix: https://github.com/eeschimosu/sienna",
+      "cta": "See the fix: https://github.com/eschimos/sienna",
       "hashtags": [
         "#bash",
         "#cli",
@@ -685,7 +685,7 @@
           "on_screen_caption": "Double-click to import"
         }
       ],
-      "cta": "Read the generator: https://github.com/eeschimosu/sienna",
+      "cta": "Read the generator: https://github.com/eschimos/sienna",
       "hashtags": [
         "#macos",
         "#terminal",
@@ -829,7 +829,7 @@
           "on_screen_caption": "sienna status"
         }
       ],
-      "cta": "brew install eeschimosu/tap/sienna",
+      "cta": "brew install eschimos/tap/sienna",
       "hashtags": [
         "#dotfiles",
         "#homebrew",
@@ -925,7 +925,7 @@
           "on_screen_caption": "Blocked by name"
         }
       ],
-      "cta": "See the check: https://github.com/eeschimosu/sienna",
+      "cta": "See the check: https://github.com/eschimos/sienna",
       "hashtags": [
         "#homebrew",
         "#bash",

@@ -170,7 +170,7 @@ function Install() {
         })}
       </div>
       <p className="foot">
-        <code>brew install eeschimosu/tap/sienna</code>
+        <code>brew install eschimos/tap/sienna</code>
         <span>Free and open source, MIT</span>
       </p>
     </>

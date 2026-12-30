@@ -15,7 +15,7 @@
 | **Bundle ID** | `io.iglustar.sienna` | — |
 | **Version** | `1.1.1` (Build `1`) | — |
 | **Price** | Free (Open Source, MIT) | — |
-| **Support URL** | `https://github.com/eeschimosu/sienna/issues` | — |
+| **Support URL** | `https://github.com/eschimos/sienna/issues` | — |
 | **Marketing URL** | `https://sienna.iglustar.io` | — |
 | **Privacy Policy URL** | `https://sienna.iglustar.io/privacy` | — |
 | **Age Rating** | `4+` (No objectionable content) | — |
@@ -56,7 +56,7 @@ WHAT YOU CAN DO IN SIENNA STUDIO
 • Offline & Private by Design
   No accounts, no sign-in, no tracking, no analytics, and zero network requests. Everything runs locally on your iPhone or iPad.
 
-Open-source under the MIT License: https://github.com/eeschimosu/sienna
+Open-source under the MIT License: https://github.com/eschimos/sienna
 Interactive web studio & CLI tap: https://sienna.iglustar.io
 ```
 

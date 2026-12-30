@@ -226,7 +226,7 @@ const COMMITS = [
     hash: "8f3a1c2",
     branch: "main",
     msg: "Generate all 30 app configs from palette.json",
-    author: "eeschimosu",
+    author: "eschimos",
     diff: [
       { kind: "ctx", text: "  \"appearance\": \"light\"," },
       { kind: "del", text: "- \"accent\": \"#C15F3C\"," },
@@ -238,7 +238,7 @@ const COMMITS = [
     hash: "4d90e1b",
     branch: "main",
     msg: "Fix iTerm2 ANSI 0-15 and Xcode plist format",
-    author: "eeschimosu",
+    author: "eschimos",
     diff: [
       { kind: "del", text: "- \"Ansi 2 Color\": \"#b5bd68\" // Tomorrow Night" },
       { kind: "add", text: "+ \"Ansi 2 Color\": \"#4a8c5c\" // Sienna string green" },
@@ -249,7 +249,7 @@ const COMMITS = [
     hash: "1c7e4f8",
     branch: "develop",
     msg: "Add SwiftUI and Jetpack Compose mobile themes",
-    author: "eeschimosu",
+    author: "eschimos",
     diff: [
       { kind: "add", text: "+ themes/ios/SiennaTheme.swift" },
       { kind: "add", text: "+ themes/android/SiennaTheme.kt" },
@@ -374,7 +374,7 @@ export function Workbench({
       out.push({
         id: nextId + 1,
         kind: "text",
-        text: `==> Tapping eeschimosu/tap\n==> Installing sienna v${palette.version} (warm parchment + terracotta)\n🍺  /opt/homebrew/Cellar/sienna/${palette.version}: 30 integrations ready`,
+        text: `==> Tapping eschimos/tap\n==> Installing sienna v${palette.version} (warm parchment + terracotta)\n🍺  /opt/homebrew/Cellar/sienna/${palette.version}: 30 integrations ready`,
       });
     } else if (cmd === "help") {
       out.push({
