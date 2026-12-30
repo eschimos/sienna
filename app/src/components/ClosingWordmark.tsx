@@ -109,7 +109,7 @@ export function ClosingWordmark({ palette, exportPalette, platform, onOpenLegal 
               className="inline-flex items-center gap-1 py-2 underline decoration-dotted underline-offset-4 transition-colors duration-200 hover:underline"
               style={{ color: palette.surfaces.fg }}
             >
-              github.com/eeschimosu/sienna
+              github.com/eschimos/sienna
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
             <a

@@ -1254,7 +1254,7 @@ wtf:
         "displayName": "Sienna",
         "description": p["description"],
         "version": ver,
-        "publisher": "eeschimosu",
+        "publisher": "eschimos",
         "engines": {"vscode": "^1.75.0"},
         "categories": ["Themes"],
         "contributes": {
@@ -1275,7 +1275,7 @@ wtf:
     vsix_manifest = f"""<?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
   <Metadata>
-    <Identity Language="en-US" Id="sienna-theme" Version="{ver}" Publisher="eeschimosu"/>
+    <Identity Language="en-US" Id="sienna-theme" Version="{ver}" Publisher="eschimos"/>
     <DisplayName>Sienna</DisplayName>
     <Description xml:space="preserve">{p['description']}</Description>
     <Tags>theme,light,warm,terracotta,sienna,__color-theme</Tags>

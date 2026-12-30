@@ -2,7 +2,7 @@
 
 > **Drafts only.** Nothing here has been posted or submitted. A person reviews, edits and publishes each item.
 >
-> Canonical links: `https://sienna.iglustar.io` · `https://github.com/eeschimosu/sienna` · `brew install eeschimosu/tap/sienna`
+> Canonical links: `https://sienna.iglustar.io` · `https://github.com/eschimos/sienna` · `brew install eschimos/tap/sienna`
 >
 > Related: [`DIRECTORIES_AND_BACKLINKS.md`](DIRECTORIES_AND_BACKLINKS.md) (lists, Homebrew, Lobsters, HN timing) · [`SOCIAL_30D.json`](SOCIAL_30D.json) (30 posts, 10 video scripts) · [`APP_STORE_LAUNCH_PACK.md`](APP_STORE_LAUNCH_PACK.md) (App Store metadata)
 
@@ -26,9 +26,9 @@ These are in order. The first one blocks the launch.
 - [ ] **Cut `v1.1.1`** (steps in [section 8.3](#83-homebrew-v111)). `brew install` still serves `v1.1.0`, where `sienna uninstall` restores the old backup over a theme file you edited after installing. `main` keeps the edited file. The drafts below describe `main`.
 - [x] **Fix the GitHub repo description.** It says "38+" targets. The repo compiles 30.
   ```bash
-  gh repo edit eeschimosu/sienna --description "Warm light theme (parchment + terracotta) compiled from one palette.json into 30 terminal, editor, TUI, web, iOS and Android configs."
+  gh repo edit eschimos/sienna --description "Warm light theme (parchment + terracotta) compiled from one palette.json into 30 terminal, editor, TUI, web, iOS and Android configs."
   ```
-- [ ] **Test the install on a clean macOS account and on Linux:** `brew install eeschimosu/tap/sienna && sienna doctor && sienna install all --dry-run`.
+- [ ] **Test the install on a clean macOS account and on Linux:** `brew install eschimos/tap/sienna && sienna doctor && sienna install all --dry-run`.
 - [ ] **Rewrite the Show HN text by hand.** HN's [guidelines](https://news.ycombinator.com/newsguidelines.html) say not to post generated text. See [section 3](#3-show-hn).
 - [ ] **Keep the launch day free** for replies.
 
@@ -98,8 +98,8 @@ Some details that took more work than I expected:
 Known limits: there is no dark version to download, only a preview on the site. Terracotta itself is 2.99:1 on the background, so it is for borders and cursors, not text. Comments and a few syntax colors are also below AA. Three of the 30 targets (Harlequin, abtop, bat) pick the closest built-in theme because of how those tools handle colors.
 
 To try it without installing anything: https://sienna.iglustar.io
-Install: brew install eeschimosu/tap/sienna
-Source (MIT): https://github.com/eeschimosu/sienna
+Install: brew install eschimos/tap/sienna
+Source (MIT): https://github.com/eschimos/sienna
 
 I would like to hear which colors don't work on your display, and which tool is missing.
 ```
@@ -131,7 +131,7 @@ One warm parchment & terracotta theme for 30 dev tools
 
 **Topics:** Developer Tools · Open Source · Design Tools (check which of these the submission form still offers)
 
-**Links:** `https://sienna.iglustar.io` · `https://github.com/eeschimosu/sienna`
+**Links:** `https://sienna.iglustar.io` · `https://github.com/eschimos/sienna`
 
 **Pricing:** Free
 
@@ -208,13 +208,13 @@ It is a warm light theme: cream background, near-black text, one terracotta acce
 
 Install with Homebrew:
 
-brew install eeschimosu/tap/sienna
+brew install eschimos/tap/sienna
 sienna list
 
 `sienna install all` writes only Sienna's own theme files and saves a backup of anything already at that path. GUI apps are never changed for you; `sienna preview xcode` prints the import steps.
 
 Light only for now. You can look at it in the browser first: https://sienna.iglustar.io
-Source: https://github.com/eeschimosu/sienna
+Source: https://github.com/eschimos/sienna
 
 Is there a Mac app you'd want this for that isn't on the list?
 ```
@@ -245,13 +245,13 @@ sienna preview delta >> ~/.gitconfig
 
 It's one Bash script with no dependencies beyond standard tools. NO_COLOR is respected. `sienna install all --dry-run` shows the paths first.
 
-brew install eeschimosu/tap/sienna
+brew install eschimos/tap/sienna
 
 Or take a single file without the CLI:
 
 curl -fsSL --create-dirs https://sienna.iglustar.io/i/btop -o ~/.config/btop/themes/sienna.theme
 
-Source (MIT): https://github.com/eeschimosu/sienna
+Source (MIT): https://github.com/eschimos/sienna
 
 If you see an unsafe case in the install or uninstall logic, please tell me.
 ```
@@ -283,7 +283,7 @@ What I learned building it:
 Stack: React 19, Vite 8, Tailwind v4, and Hono 4 on Cloudflare Workers.
 
 Site: https://sienna.iglustar.io
-Code (MIT): https://github.com/eeschimosu/sienna
+Code (MIT): https://github.com/eschimos/sienna
 
 I'd like feedback on the sliders, especially with a keyboard or a screen reader.
 ```
@@ -314,7 +314,7 @@ I'd like feedback on the sliders, especially with a keyboard or a screen reader.
 - Colors: Sienna. #FAF9F5 background, #1a1a1a text, #D77757 accent, #8BAF80 sage, #7A92A8 steel
 
 I made the color scheme. It's MIT and the configs are generated from one palette file:
-https://github.com/eeschimosu/sienna
+https://github.com/eschimos/sienna
 
 Ghostty only:
 curl -fsSL --create-dirs https://sienna.iglustar.io/i/ghostty -o ~/.config/ghostty/themes/sienna
@@ -353,7 +353,7 @@ Limits:
 - The repo isn't laid out as a plugin, so lazy.nvim can't load it directly yet. For now it is a file you drop in colors/.
 - Comments are 3.19:1 and strings 3.84:1 on the background. If you need AA for every token, this isn't there.
 
-Source (MIT): https://github.com/eeschimosu/sienna
+Source (MIT): https://github.com/eschimos/sienna
 
 Which highlight groups look wrong in your setup?
 ```
@@ -446,9 +446,9 @@ Media: 8-second capture. Drag the light/dark divider on the site.
 Try it in the browser: https://sienna.iglustar.io
 
 Install:
-brew install eeschimosu/tap/sienna
+brew install eschimos/tap/sienna
 
-Code: https://github.com/eeschimosu/sienna
+Code: https://github.com/eschimos/sienna
 
 Which tool should I add next?
 ```
@@ -624,12 +624,12 @@ The audit fixes are on `main` but not in the `v1.1.0` tarball. They cover the un
 3. Commit, push, and wait for CI to pass.
 4. Tag the release: `git tag v1.1.1 && git push origin v1.1.1`.
 5. Run `./scripts/release.sh 1.1.1`. It downloads the public tarball and prints its SHA-256.
-6. Put the new `url` and `sha256` in `Formula/sienna.rb`, then make the same change in `eeschimosu/homebrew-tap`. The tap copy is the one people install.
+6. Put the new `url` and `sha256` in `Formula/sienna.rb`, then make the same change in `eschimos/homebrew-tap`. The tap copy is the one people install.
 7. Check it as a user would:
    ```bash
    brew update && brew upgrade sienna
-   brew style eeschimosu/tap/sienna
-   brew test eeschimosu/tap/sienna
+   brew style eschimos/tap/sienna
+   brew test eschimos/tap/sienna
    sienna version   # sienna 1.1.1
    ```
 8. Publish GitHub release notes that mention the uninstall bug in plain words.
@@ -652,16 +652,16 @@ Draft pull request: [`DIRECTORIES_AND_BACKLINKS.md`](DIRECTORIES_AND_BACKLINKS.m
 `themes/vscode/sienna-theme.vsix` installs fine by hand, but its listing page would be nearly empty. It contains no README, icon, license file or `repository` field.
 
 - [ ] Add those four to the generator in `scripts/build-themes.py`, rebuild, and run `verify.py`.
-- [ ] Create the `eeschimosu` publisher on the Marketplace. The name must match `publisher` in the extension's `package.json`.
+- [ ] Create the `eschimos` publisher on the Marketplace. The name must match `publisher` in the extension's `package.json`.
 - [ ] Install the built file locally and look at it: `code --install-extension themes/vscode/sienna-theme.vsix`.
 - [ ] Publish to the Marketplace:
   ```bash
-  npx @vscode/vsce login eeschimosu
+  npx @vscode/vsce login eschimos
   npx @vscode/vsce publish --packagePath themes/vscode/sienna-theme.vsix
   ```
 - [ ] Publish to Open VSX, which VSCodium and several other editors use:
   ```bash
-  npx ovsx create-namespace eeschimosu -p "$OVSX_PAT"
+  npx ovsx create-namespace eschimos -p "$OVSX_PAT"
   npx ovsx publish themes/vscode/sienna-theme.vsix -p "$OVSX_PAT"
   ```
 - [ ] Keep tokens out of the repo and out of shell history.

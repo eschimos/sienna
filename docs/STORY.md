@@ -51,7 +51,7 @@ Theme stickers come and go. The pain isn't picking a theme — it's keeping
 *twenty* config files in sync when you tweak one color or add one app.
 
 Sienna is a single source of truth: the palette is defined once, the
-per-app configs are generated from it, and `brew install eeschimosu/tap/sienna` applies
+per-app configs are generated from it, and `brew install eschimos/tap/sienna` applies
 the whole stack to a fresh machine in under a minute.
 
 If you change `#D77757` here, every app changes the next time you reinstall.

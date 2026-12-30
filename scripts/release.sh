@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Safe release tarball hash helper for eeschimosu/sienna.
+# Safe release tarball hash helper for eschimos/sienna.
 # Ensures themes are freshly built & verified, checks version parity against palette.json,
 # and hashes the real published tag tarball (failing fast on HTTP 404/401 so a 404 body is NEVER hashed).
 set -euo pipefail
@@ -20,7 +20,7 @@ python3 scripts/build-themes.py
 python3 scripts/verify.py
 
 TAG="v$VER"
-URL="https://github.com/eeschimosu/sienna/archive/refs/tags/${TAG}.tar.gz"
+URL="https://github.com/eschimos/sienna/archive/refs/tags/${TAG}.tar.gz"
 
 echo "Checking tarball at $URL ..."
 TMP="$(mktemp)"

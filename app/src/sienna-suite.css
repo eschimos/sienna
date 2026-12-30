@@ -1,6 +1,6 @@
 /*
   Sienna suite tokens: the one look shared by every Iglustar site.
-  Source of truth: eeschimosu/sienna, app/src/sienna-suite.css. The other sites carry an identical copy;
+  Source of truth: eschimos/sienna, app/src/sienna-suite.css. The other sites carry an identical copy;
   change it here first, then copy it over. Each site maps its own variable names onto these.
 
   #D97757 is the pigment: marks, large shapes, focus on dark. White on it is only 3.1:1, so text and
