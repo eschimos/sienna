@@ -29,7 +29,7 @@ const DOCS = {
       },
       {
         title: "Web Workbench & Edge API",
-        body: "The website at sienna.iglustar.io stores a single local browser preference (sienna-theme in localStorage) only if you toggle between Sienna Light and Sienna Dark. Pigment Lab parameters (?h=&w=&p=) live only in the URL. Cloudflare serves static assets and stateless read-only API/MCP responses with standard operational edge request logs and in-memory rate-limiting — no persistent user profiles or tracking cookies.",
+        body: "The website at sienna.ichimlabs.com stores a single local browser preference (sienna-theme in localStorage) only if you toggle between Sienna Light and Sienna Dark. Pigment Lab parameters (?h=&w=&p=) live only in the URL. Cloudflare serves static assets and stateless read-only API/MCP responses with standard operational edge request logs and in-memory rate-limiting — no persistent user profiles or tracking cookies.",
       },
       {
         title: "CLI & Homebrew Tap",
@@ -39,7 +39,7 @@ const DOCS = {
       { title: "Buying Pro", body: PRO_PRIVACY },
       {
         title: "Who is responsible",
-        body: "Sienna is published by Moversclan BV, De Vunt 7, 3220 Holsbeek, Belgium (company number BE 1037.513.879), the controller for any personal data described here. Privacy questions and requests: privacy@iglustar.io. For security reports, open a private security advisory on GitHub.",
+        body: "Sienna is published by Moversclan BV, De Vunt 7, 3220 Holsbeek, Belgium (company number BE 1037.513.879), the controller for any personal data described here. Privacy questions and requests: hello@ichimlabs.com. For security reports, open a private security advisory on GitHub.",
       },
       {
         title: "Your rights",
@@ -72,7 +72,7 @@ const DOCS = {
       },
       {
         title: "Changes & contact",
-        body: "If these terms change, the effective date below changes too. Sienna is published by Moversclan BV, De Vunt 7, 3220 Holsbeek, Belgium (company number BE 1037.513.879). Write to privacy@iglustar.io, or open an issue on GitHub.",
+        body: "If these terms change, the effective date below changes too. Sienna is published by Moversclan BV, De Vunt 7, 3220 Holsbeek, Belgium (company number BE 1037.513.879). Write to hello@ichimlabs.com, or open an issue on GitHub.",
       },
     ],
   },
@@ -169,11 +169,11 @@ export function LegalPage({ doc, palette, onBack }: LegalPageProps) {
             Effective {effective} · {SITE_URL}/{doc}
           </span>
           <a
-            href="mailto:privacy@iglustar.io"
+            href="mailto:hello@ichimlabs.com"
             className="inline-flex items-center py-1 font-semibold underline decoration-dotted underline-offset-4"
             style={{ color: palette.surfaces.fg, textDecorationColor: palette.accent.dark }}
           >
-            privacy@iglustar.io
+            hello@ichimlabs.com
           </a>
           <a
             href={`${SITE_CONTENT.repoUrl}/issues`}

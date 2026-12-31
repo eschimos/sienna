@@ -618,7 +618,7 @@ export function Workbench({
                               <span style={{ color: tp.accent.dark }} className="font-semibold">
                                 Undo:
                               </span>{" "}
-                              curl -s https://sienna.iglustar.io/reset ·{" "}
+                              curl -s https://sienna.ichimlabs.com/reset ·{" "}
                               <span style={{ color: tMuted }}>Run &apos;clear&apos; to restore panel</span>
                             </div>
                           </div>

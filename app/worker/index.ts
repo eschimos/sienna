@@ -25,7 +25,7 @@ interface Env extends ProEnv {
   SITE_URL?: string;
 }
 
-const DEFAULT_SITE_URL = "https://sienna.iglustar.io";
+const DEFAULT_SITE_URL = "https://sienna.ichimlabs.com";
 const LEGACY_HOSTS = new Set(["sienna.ichim.me"]);
 const API_CSP = "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; frame-ancestors 'none'";
 const HSTS = "max-age=31536000; includeSubDomains";

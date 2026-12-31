@@ -16,7 +16,7 @@ The keywords leave out words from the name and subtitle, which Apple already sea
 | Bundle ID | `io.iglustar.sienna` |
 | Version | `1.1.1` |
 | Categories | Developer Tools / Graphics & Design |
-| Website and support | https://sienna.iglustar.io |
-| Privacy policy | https://sienna.iglustar.io/privacy |
+| Website and support | https://sienna.ichimlabs.com |
+| Privacy policy | https://sienna.ichimlabs.com/privacy |
 | Privacy manifest | `ios/SiennaStudio/PrivacyInfo.xcprivacy` |
 | Account deletion | No account and no network requests. |

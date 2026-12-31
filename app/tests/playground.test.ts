@@ -82,7 +82,7 @@ describe("Component playground source", () => {
             radius: 7,
             density: "roomy",
           };
-          const css = buildCss(config, light, "https://sienna.iglustar.io/i/web-css");
+          const css = buildCss(config, light, "https://sienna.ichimlabs.com/i/web-css");
           expect(css).toContain(`var(--sienna-${token(key).name})`);
           expect(css).toContain("border-radius: 7px");
           expect(css).not.toMatch(/#[0-9a-f]{6}|undefined|NaN/i);
