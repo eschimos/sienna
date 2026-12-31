@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sienna.iglustar.io/sitemap.xml
+Sitemap: https://sienna.ichimlabs.com/sitemap.xml

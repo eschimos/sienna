@@ -1,7 +1,7 @@
 {
   "project": "Sienna",
   "repo": "https://github.com/eschimos/sienna",
-  "site_url": "https://sienna.iglustar.io",
+  "site_url": "https://sienna.ichimlabs.com",
   "install_cmd": "brew install eschimos/tap/sienna",
   "license": "MIT",
   "generated_for": [
@@ -44,7 +44,7 @@
       "hook": "The Sienna background is #FAF9F5, not #FFFFFF.",
       "copy": "It is warm enough to stop looking like a blank browser tab, and pale enough that it does not read as yellow. Ink is #1a1a1a. The pair measures 16.5:1, well past the 7:1 that WCAG AAA asks for.",
       "visual_asset": "Two swatches side by side, #FFFFFF and #FAF9F5, each with the same #1a1a1a code sample.",
-      "cta": "See it live: https://sienna.iglustar.io"
+      "cta": "See it live: https://sienna.ichimlabs.com"
     },
     {
       "day": 3,
@@ -101,7 +101,7 @@
       "hook": "You can tune the theme before you install it.",
       "copy": "Pigment Lab has three sliders: hue (-24 to 24), warmth (-15 to 15) and paper (-4 to 3). The values live in the URL as ?h=&w=&p=, so a shade is a link you can send to someone.",
       "visual_asset": "Screen capture: drag the hue slider, watch the previews recolor and the URL update.",
-      "cta": "Try Tuscan Clay: https://sienna.iglustar.io/?h=-8&w=10&p=-2"
+      "cta": "Try Tuscan Clay: https://sienna.ichimlabs.com/?h=-8&w=10&p=-2"
     },
     {
       "day": 7,
@@ -116,7 +116,7 @@
       "hook": "Our own accent color fails WCAG AA as body text.",
       "copy": "#D77757 on #FAF9F5 is 2.99:1. It works for borders, cursors and focus. Where a button label needs to be readable, Sienna uses the darker #B85535: white on it measures 4.78:1.",
       "visual_asset": "Contrast card: #D77757 at 2.99:1 next to #B85535 at 4.54:1 on parchment.",
-      "cta": "Accent and ink ratios, as JSON: https://sienna.iglustar.io/api/palette"
+      "cta": "Accent and ink ratios, as JSON: https://sienna.ichimlabs.com/api/palette"
     },
     {
       "day": 8,
@@ -130,7 +130,7 @@
       "hook": "Every Sienna config has a curl URL.",
       "copy": "GET /i/ghostty is a 302 to /api/export/ghostty, so keep the -L in curl -fsSL. Add --create-dirs when saving, because ~/.config/ghostty/themes may not exist yet. A Hono 4 Worker on Cloudflare serves it.",
       "visual_asset": "Terminal recording: the curl command, then `head -8` of the saved Ghostty theme.",
-      "cta": "curl -fsSL --create-dirs https://sienna.iglustar.io/i/ghostty -o ~/.config/ghostty/themes/sienna"
+      "cta": "curl -fsSL --create-dirs https://sienna.ichimlabs.com/i/ghostty -o ~/.config/ghostty/themes/sienna"
     },
     {
       "day": 9,
@@ -174,7 +174,7 @@
       "hook": "Move the hue slider and an accessible color can stop being accessible.",
       "copy": "In the Roman Ochre preset the dark accent lands on #BF762E, 3.35:1 on paper. ensureMinContrast lowers its lightness in 2-point steps until it passes 4.5:1. Result: #9E6226 at 4.64:1.",
       "visual_asset": "Two swatches with ratios: raw #BF762E (3.35:1) and corrected #9E6226 (4.64:1).",
-      "cta": "Roman Ochre: https://sienna.iglustar.io/?h=15&w=6&p=-1"
+      "cta": "Roman Ochre: https://sienna.ichimlabs.com/?h=15&w=6&p=-1"
     },
     {
       "day": 12,
@@ -218,7 +218,7 @@
       "hook": "The Sienna site opens in light mode even if your OS is set to dark.",
       "copy": "It is a light theme, so the first thing you see should be the thing you would install. A small boot script checks only your saved choice. A test fails if that script ever mentions prefers-color-scheme.",
       "visual_asset": "Screen capture: OS in dark mode, the site opening in Sienna Light, then the header toggle.",
-      "cta": "Open it: https://sienna.iglustar.io"
+      "cta": "Open it: https://sienna.ichimlabs.com"
     },
     {
       "day": 15,
@@ -233,7 +233,7 @@
       "hook": "There is a dark Sienna, but you cannot download it.",
       "copy": "The site has a dark preview on warm umber (#211813), with a divider you can drag to compare the two. All 30 shipped configs are light. The dark tokens exist only in the web app, not in palette.json.",
       "visual_asset": "Screen capture: drag the light/dark divider slowly across the editor preview.",
-      "cta": "Drag the divider: https://sienna.iglustar.io"
+      "cta": "Drag the divider: https://sienna.ichimlabs.com"
     },
     {
       "day": 16,
@@ -275,7 +275,7 @@
       "hook": "Not all 30 Sienna targets are full custom themes.",
       "copy": "Harlequin did not accept custom hex themes when this was built, so its config selects flexoki, the closest warm built-in. abtop uses its light preset. bat uses the ANSI theme and inherits your terminal's colors.",
       "visual_asset": "Still: the three config files, each a few lines long, with their comments visible.",
-      "cta": "All 30, with notes: https://sienna.iglustar.io"
+      "cta": "All 30, with notes: https://sienna.ichimlabs.com"
     },
     {
       "day": 19,
@@ -333,7 +333,7 @@
       "hook": "Sienna has a small MCP server with two read-only tools.",
       "copy": "One computes a palette with contrast ratios. The other returns a config for any of the 30 targets. It is POST /mcp over Streamable HTTP, needs no login and is limited to 60 requests a minute.",
       "visual_asset": "Screenshot: an MCP client calling export_terminal_theme with id=ghostty.",
-      "cta": "Discovery file: https://sienna.iglustar.io/.well-known/mcp.json"
+      "cta": "Discovery file: https://sienna.ichimlabs.com/.well-known/mcp.json"
     },
     {
       "day": 23,
@@ -488,9 +488,9 @@
         },
         {
           "t": "23-28s",
-          "visual": "sienna.iglustar.io on a phone, then the repo page.",
+          "visual": "sienna.ichimlabs.com on a phone, then the repo page.",
           "voiceover": "It's open source, and you can try it in the browser first.",
-          "on_screen_caption": "sienna.iglustar.io"
+          "on_screen_caption": "sienna.ichimlabs.com"
         }
       ],
       "cta": "Read palette.json: https://github.com/eschimos/sienna",
@@ -538,10 +538,10 @@
           "t": "22-26s",
           "visual": "Finished Ghostty window in the tuned shade.",
           "voiceover": "Try it, then send someone your version.",
-          "on_screen_caption": "sienna.iglustar.io"
+          "on_screen_caption": "sienna.ichimlabs.com"
         }
       ],
-      "cta": "Tune your own: https://sienna.iglustar.io",
+      "cta": "Tune your own: https://sienna.ichimlabs.com",
       "hashtags": [
         "#colortheme",
         "#terminal",
@@ -589,7 +589,7 @@
           "on_screen_caption": "Check the ratios"
         }
       ],
-      "cta": "Inspect the contrast: https://sienna.iglustar.io",
+      "cta": "Inspect the contrast: https://sienna.ichimlabs.com",
       "hashtags": [
         "#accessibility",
         "#a11y",
@@ -733,7 +733,7 @@
           "on_screen_caption": "Try the tabs"
         }
       ],
-      "cta": "Open the site: https://sienna.iglustar.io",
+      "cta": "Open the site: https://sienna.ichimlabs.com",
       "hashtags": [
         "#webperf",
         "#javascript",
@@ -752,7 +752,7 @@
       "scenes": [
         {
           "t": "0-3s",
-          "visual": "macOS in dark mode, browser opens sienna.iglustar.io in cream.",
+          "visual": "macOS in dark mode, browser opens sienna.ichimlabs.com in cream.",
           "voiceover": "This website ignores your dark mode setting on purpose.",
           "on_screen_caption": "On purpose"
         },
@@ -778,10 +778,10 @@
           "t": "24-28s",
           "visual": "Sunlit desk, laptop running Ghostty in Sienna.",
           "voiceover": "If you work in daylight, give it a morning.",
-          "on_screen_caption": "sienna.iglustar.io"
+          "on_screen_caption": "sienna.ichimlabs.com"
         }
       ],
-      "cta": "Compare them: https://sienna.iglustar.io",
+      "cta": "Compare them: https://sienna.ichimlabs.com",
       "hashtags": [
         "#lightmode",
         "#darkmode",
@@ -877,7 +877,7 @@
           "on_screen_caption": "Tested at the extremes"
         }
       ],
-      "cta": "Try Roman Ochre: https://sienna.iglustar.io/?h=15&w=6&p=-1",
+      "cta": "Try Roman Ochre: https://sienna.ichimlabs.com/?h=15&w=6&p=-1",
       "hashtags": [
         "#accessibility",
         "#colortheory",

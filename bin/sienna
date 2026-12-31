@@ -482,7 +482,7 @@ Examples:
   sienna preview delta >> ~/.gitconfig
   sienna export swift > SiennaTheme.swift
 
-Web studio: https://sienna.iglustar.io
+Web studio: https://sienna.ichimlabs.com
 EOF
 }
 

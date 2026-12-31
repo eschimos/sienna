@@ -15,7 +15,7 @@ export function SuiteRow() {
     <nav className="suite-row" aria-label="Iglustar tools">
       <a href="https://iglustar.io">Iglustar</a>
       {SITES.map(([name, host]) => (
-        <a key={host} href={`https://${host}.iglustar.io`} aria-current={name === CURRENT ? "true" : undefined}>
+        <a key={host} href={`https://${host}.ichimlabs.com`} aria-current={name === CURRENT ? "true" : undefined}>
           {name}
         </a>
       ))}

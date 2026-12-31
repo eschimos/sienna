@@ -523,14 +523,14 @@ private struct AboutPrivacySheet: View {
                     Text("Sienna Studio runs 100% on-device with zero accounts, zero tracking, and zero data collection.")
                         .font(.subheadline)
                         .foregroundStyle(store.fg.swiftUIColor)
-                    if let privacyURL = URL(string: "https://sienna.iglustar.io/privacy") {
+                    if let privacyURL = URL(string: "https://sienna.ichimlabs.com/privacy") {
                         Link("Read Privacy Policy", destination: privacyURL)
                             .foregroundStyle(store.accentDark.swiftUIColor)
                     }
                 }
-                ProSettingsSection(name: "Sienna", site: URL(string: "https://sienna.iglustar.io/#pro")!, store: pro)
+                ProSettingsSection(name: "Sienna", site: URL(string: "https://sienna.ichimlabs.com/#pro")!, store: pro)
                 Section("Support & Open Source") {
-                    if let studioURL = URL(string: "https://sienna.iglustar.io") {
+                    if let studioURL = URL(string: "https://sienna.ichimlabs.com") {
                         Link("Sienna Studio Web", destination: studioURL)
                             .foregroundStyle(store.accentDark.swiftUIColor)
                     }

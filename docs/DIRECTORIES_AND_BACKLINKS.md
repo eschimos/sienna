@@ -2,7 +2,7 @@
 
 > **Drafts only.** Nothing here has been submitted. Third-party rules were checked on 2026-12-24. Read them again on the day you submit.
 >
-> Canonical links: `https://sienna.iglustar.io` · `https://github.com/eschimos/sienna` · `brew install eschimos/tap/sienna`
+> Canonical links: `https://sienna.ichimlabs.com` · `https://github.com/eschimos/sienna` · `brew install eschimos/tap/sienna`
 >
 > Post copy for HN, Product Hunt, Reddit and X is in [`LAUNCH_PACK.md`](LAUNCH_PACK.md).
 
@@ -46,7 +46,7 @@
 **Section:** Command Line Utilities, after `quokka`
 
 ```markdown
-- [Sienna](https://sienna.iglustar.io) - Install one warm light theme across Terminal, iTerm2, Xcode, Alfred and command line tools, with backups of existing theme files. [![Open-Source Software][OSS Icon]](https://github.com/eschimos/sienna) ![Freeware][Freeware Icon]
+- [Sienna](https://sienna.ichimlabs.com) - Install one warm light theme across Terminal, iTerm2, Xcode, Alfred and command line tools, with backups of existing theme files. [![Open-Source Software][OSS Icon]](https://github.com/eschimos/sienna) ![Freeware][Freeware Icon]
 ```
 
 **PR title:** `Add Sienna`
@@ -56,7 +56,7 @@
 ```markdown
 0. [x] I have read the [Contribution Guidelines](https://github.com/iCHAIT/awesome-macOS/blob/master/.github/contributing.md)
 1. [x] I confirm that I have read and understood the sections about "AI"-adjacent software
-2. [x] Project URL: https://sienna.iglustar.io (source: https://github.com/eschimos/sienna)
+2. [x] Project URL: https://sienna.ichimlabs.com (source: https://github.com/eschimos/sienna)
 3. [x] Why should this project be added: It generates native macOS theme files (`.terminal`, `.itermcolors`, `.xccolortheme`, `.alfredappearance`) from one palette, so those apps match. The command line tool writes only its own theme files and backs up anything already there. It is MIT licensed and free. I am the author.
 4. [x] End all descriptions with a full stop/period
 5. [x] Entry is ordered alphabetically
@@ -74,25 +74,25 @@ Tick the boxes only after doing what they say.
 `README.md`
 
 ```markdown
-* [Sienna](https://sienna.iglustar.io) - Warm light theme for Terminal, iTerm2, Ghostty, Xcode and command line tools, generated from one palette. [![][OSS]](https://github.com/eschimos/sienna) ![][FREE]
+* [Sienna](https://sienna.ichimlabs.com) - Warm light theme for Terminal, iTerm2, Ghostty, Xcode and command line tools, generated from one palette. [![][OSS]](https://github.com/eschimos/sienna) ![][FREE]
 ```
 
 `README-zh.md`
 
 ```markdown
-* [Sienna](https://sienna.iglustar.io) - 由同一套配色生成的暖色浅色主题，支持 Terminal、iTerm2、Ghostty、Xcode 和命令行工具。 [![][OSS]](https://github.com/eschimos/sienna) ![][FREE]
+* [Sienna](https://sienna.ichimlabs.com) - 由同一套配色生成的暖色浅色主题，支持 Terminal、iTerm2、Ghostty、Xcode 和命令行工具。 [![][OSS]](https://github.com/eschimos/sienna) ![][FREE]
 ```
 
 `README-ja.md`
 
 ```markdown
-* [Sienna](https://sienna.iglustar.io) - 1つのパレットから生成される暖色系ライトテーマ。Terminal、iTerm2、Ghostty、Xcode、コマンドラインツールに対応。 [![][OSS]](https://github.com/eschimos/sienna) ![][FREE]
+* [Sienna](https://sienna.ichimlabs.com) - 1つのパレットから生成される暖色系ライトテーマ。Terminal、iTerm2、Ghostty、Xcode、コマンドラインツールに対応。 [![][OSS]](https://github.com/eschimos/sienna) ![][FREE]
 ```
 
 `README-ko.md`
 
 ```markdown
-* [Sienna](https://sienna.iglustar.io) - 하나의 팔레트에서 생성되는 따뜻한 라이트 테마. Terminal, iTerm2, Ghostty, Xcode, 명령줄 도구 지원. [![][OSS]](https://github.com/eschimos/sienna) ![][FREE]
+* [Sienna](https://sienna.ichimlabs.com) - 하나의 팔레트에서 생성되는 따뜻한 라이트 테마. Terminal, iTerm2, Ghostty, Xcode, 명령줄 도구 지원. [![][OSS]](https://github.com/eschimos/sienna) ![][FREE]
 ```
 
 Ask a native speaker to read the three translations, or tell the maintainer they need a check. Confirm that each language file uses the same section and icon syntax.
@@ -102,7 +102,7 @@ Ask a native speaker to read the three translations, or tell the maintainer they
 **PR body**
 
 ```markdown
-Adds [Sienna](https://sienna.iglustar.io), a free, MIT-licensed light theme for macOS terminals, editors and command line tools.
+Adds [Sienna](https://sienna.ichimlabs.com), a free, MIT-licensed light theme for macOS terminals, editors and command line tools.
 
 - Section: Terminal Apps, in alphabetical order
 - Updated in all four README files
@@ -130,7 +130,7 @@ GitHub shows this repo as archived, so it cannot accept pull requests. Its rules
 **Row** (columns: `category,name,homepage,git,description`)
 
 ```csv
-dotfiles,sienna,https://sienna.iglustar.io,https://github.com/eschimos/sienna,"Installs one warm light theme across terminals, editors and TUIs. Backs up existing theme files and prints snippets for shared configs instead of editing them."
+dotfiles,sienna,https://sienna.ichimlabs.com,https://github.com/eschimos/sienna,"Installs one warm light theme across terminals, editors and TUIs. Backs up existing theme files and prints snippets for shared configs instead of editing them."
 ```
 
 **PR title:** `Add sienna`
@@ -190,7 +190,7 @@ When it qualifies:
 | Field | Value |
 |---|---|
 | Name | `Sienna` |
-| Website | `https://sienna.iglustar.io` |
+| Website | `https://sienna.ichimlabs.com` |
 | Source code | `https://github.com/eschimos/sienna` |
 | License | Open Source (MIT) |
 | Price | Free |
@@ -375,7 +375,7 @@ ANSI 15 matches the background in the original theme. I am fine with the generat
 Until it is merged:
 
 ```bash
-curl -fsSL --create-dirs https://sienna.iglustar.io/i/ghostty -o ~/.config/ghostty/themes/sienna
+curl -fsSL --create-dirs https://sienna.ichimlabs.com/i/ghostty -o ~/.config/ghostty/themes/sienna
 ```
 
 ### 8.2 Neovim
@@ -413,7 +413,7 @@ Add `eschimos/sienna`
 
 A warm light theme for VS Code: cream background, dark ink, one terracotta accent.
 
-Matching themes for Ghostty, iTerm2, tmux, Neovim, Xcode and other tools come from the same palette: https://sienna.iglustar.io
+Matching themes for Ghostty, iTerm2, tmux, Neovim, Xcode and other tools come from the same palette: https://sienna.ichimlabs.com
 
 To use it, open the Command Palette, run **Preferences: Color Theme** and choose **Sienna**.
 

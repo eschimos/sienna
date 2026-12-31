@@ -1,11 +1,11 @@
 const rawSiteUrl =
-  (import.meta.env.VITE_SITE_URL as string | undefined) || "https://sienna.iglustar.io";
+  (import.meta.env.VITE_SITE_URL as string | undefined) || "https://sienna.ichimlabs.com";
 
 export const SITE_URL = rawSiteUrl.replace(/\/+$/, "");
 export const SITE_HOST = (() => {
   try {
     return new URL(SITE_URL).host;
   } catch {
-    return "sienna.iglustar.io";
+    return "sienna.ichimlabs.com";
   }
 })();

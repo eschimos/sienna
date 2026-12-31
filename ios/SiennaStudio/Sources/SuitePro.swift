@@ -202,7 +202,7 @@ public struct ProSettingsSection: View {
     private let store: ProStore
     @State private var key = ""
 
-    /// `site` is the app's website, for example `linkmedic.iglustar.io`.
+    /// `site` is the app's website, for example `linkmedic.ichimlabs.com`.
     public init(name: String, site: URL, store: ProStore) {
         self.name = name
         self.site = site

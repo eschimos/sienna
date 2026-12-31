@@ -16,8 +16,8 @@
 | **Version** | `1.1.1` (Build `1`) | — |
 | **Price** | Free (Open Source, MIT) | — |
 | **Support URL** | `https://github.com/eschimos/sienna/issues` | — |
-| **Marketing URL** | `https://sienna.iglustar.io` | — |
-| **Privacy Policy URL** | `https://sienna.iglustar.io/privacy` | — |
+| **Marketing URL** | `https://sienna.ichimlabs.com` | — |
+| **Privacy Policy URL** | `https://sienna.ichimlabs.com/privacy` | — |
 | **Age Rating** | `4+` (No objectionable content) | — |
 
 ### Keywords (99 / 100 chars)
@@ -57,7 +57,7 @@ WHAT YOU CAN DO IN SIENNA STUDIO
   No accounts, no sign-in, no tracking, no analytics, and zero network requests. Everything runs locally on your iPhone or iPad.
 
 Open-source under the MIT License: https://github.com/eschimos/sienna
-Interactive web studio & CLI tap: https://sienna.iglustar.io
+Interactive web studio & CLI tap: https://sienna.ichimlabs.com
 ```
 
 ---
@@ -93,13 +93,13 @@ Suggested review walkthrough:
 
 ## 4. Technical Pre-Submission Checklist
 
-- [x] In-app **About & Privacy** sheet (`info.circle` toolbar button) links directly to `https://sienna.iglustar.io/privacy` and GitHub Issues (Guideline 5.1.1(i) & 1.5)
+- [x] In-app **About & Privacy** sheet (`info.circle` toolbar button) links directly to `https://sienna.ichimlabs.com/privacy` and GitHub Issues (Guideline 5.1.1(i) & 1.5)
 - [x] No competing mobile platform names inside the iOS app or App Store metadata (Guideline 2.3.10)
 - [x] `ios/SiennaStudio/ci_scripts/ci_post_clone.sh` placed beside `SiennaStudio.xcodeproj` for Xcode Cloud
 - [x] `ios/SiennaStudio/PrivacyInfo.xcprivacy` added and wired into `SiennaStudio.xcodeproj` Resources build phase
 - [x] `ITSAppUsesNonExemptEncryption = false` set in `ios/SiennaStudio/Info.plist`
 - [x] `UISupportedInterfaceOrientations~ipad` includes all 4 orientations for iPad multitasking compliance
 - [x] `AppIcon-1024.png` verified `1024×1024`, 8-bit RGB, **opaque (no alpha channel)** via `scripts/verify.py`
-- [x] Live Privacy Policy published at `https://sienna.iglustar.io/privacy` (`200 OK`)
+- [x] Live Privacy Policy published at `https://sienna.ichimlabs.com/privacy` (`200 OK`)
 - [ ] Archive & upload via Xcode 26+ / Xcode Cloud on macOS (`Product → Archive`, set Apple Developer Team signing)
 - [ ] Capture iPhone 6.9" and iPad 13" screenshots from Simulator and attach in App Store Connect

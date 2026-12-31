@@ -2,7 +2,7 @@
 
 > **Drafts only.** Nothing here has been posted or submitted. A person reviews, edits and publishes each item.
 >
-> Canonical links: `https://sienna.iglustar.io` · `https://github.com/eschimos/sienna` · `brew install eschimos/tap/sienna`
+> Canonical links: `https://sienna.ichimlabs.com` · `https://github.com/eschimos/sienna` · `brew install eschimos/tap/sienna`
 >
 > Related: [`DIRECTORIES_AND_BACKLINKS.md`](DIRECTORIES_AND_BACKLINKS.md) (lists, Homebrew, Lobsters, HN timing) · [`SOCIAL_30D.json`](SOCIAL_30D.json) (30 posts, 10 video scripts) · [`APP_STORE_LAUNCH_PACK.md`](APP_STORE_LAUNCH_PACK.md) (App Store metadata)
 
@@ -58,7 +58,7 @@ Checked against the repo on 2026-12-24. Recheck after any change to `palette.jso
 - "Live Ghostty terminal in the browser". The site runs a simulated shell.
 - "Dark mode". The dark palette is a preview on the site. No dark config ships.
 - "On the App Store". The iOS app currently builds from source.
-- Over-claiming `/try` compatibility before testing it in your own terminal (`curl -s https://sienna.iglustar.io/try` emits OSC 4/10/11/12; `curl -s https://sienna.iglustar.io/reset` emits OSC 104/110/111/112). Once verified in Ghostty/kitty/iTerm2, it is a good extra line for the HN comment and `r/commandline`.
+- Over-claiming `/try` compatibility before testing it in your own terminal (`curl -s https://sienna.ichimlabs.com/try` emits OSC 4/10/11/12; `curl -s https://sienna.ichimlabs.com/reset` emits OSC 104/110/111/112). Once verified in Ghostty/kitty/iTerm2, it is a good extra line for the HN comment and `r/commandline`.
 
 ---
 
@@ -78,7 +78,7 @@ Show HN: Sienna – One warm parchment/terracotta palette compiled into 30 tools
 Show HN: Sienna – a light terminal theme generated from one palette file
 ```
 
-**URL:** `https://sienna.iglustar.io`
+**URL:** `https://sienna.ichimlabs.com`
 
 **First comment**
 
@@ -97,7 +97,7 @@ Some details that took more work than I expected:
 
 Known limits: there is no dark version to download, only a preview on the site. Terracotta itself is 2.99:1 on the background, so it is for borders and cursors, not text. Comments and a few syntax colors are also below AA. Three of the 30 targets (Harlequin, abtop, bat) pick the closest built-in theme because of how those tools handle colors.
 
-To try it without installing anything: https://sienna.iglustar.io
+To try it without installing anything: https://sienna.ichimlabs.com
 Install: brew install eschimos/tap/sienna
 Source (MIT): https://github.com/eschimos/sienna
 
@@ -131,7 +131,7 @@ One warm parchment & terracotta theme for 30 dev tools
 
 **Topics:** Developer Tools · Open Source · Design Tools (check which of these the submission form still offers)
 
-**Links:** `https://sienna.iglustar.io` · `https://github.com/eschimos/sienna`
+**Links:** `https://sienna.ichimlabs.com` · `https://github.com/eschimos/sienna`
 
 **Pricing:** Free
 
@@ -213,7 +213,7 @@ sienna list
 
 `sienna install all` writes only Sienna's own theme files and saves a backup of anything already at that path. GUI apps are never changed for you; `sienna preview xcode` prints the import steps.
 
-Light only for now. You can look at it in the browser first: https://sienna.iglustar.io
+Light only for now. You can look at it in the browser first: https://sienna.ichimlabs.com
 Source: https://github.com/eschimos/sienna
 
 Is there a Mac app you'd want this for that isn't on the list?
@@ -249,7 +249,7 @@ brew install eschimos/tap/sienna
 
 Or take a single file without the CLI:
 
-curl -fsSL --create-dirs https://sienna.iglustar.io/i/btop -o ~/.config/btop/themes/sienna.theme
+curl -fsSL --create-dirs https://sienna.ichimlabs.com/i/btop -o ~/.config/btop/themes/sienna.theme
 
 Source (MIT): https://github.com/eschimos/sienna
 
@@ -282,7 +282,7 @@ What I learned building it:
 
 Stack: React 19, Vite 8, Tailwind v4, and Hono 4 on Cloudflare Workers.
 
-Site: https://sienna.iglustar.io
+Site: https://sienna.ichimlabs.com
 Code (MIT): https://github.com/eschimos/sienna
 
 I'd like feedback on the sliders, especially with a keyboard or a screen reader.
@@ -317,7 +317,7 @@ I made the color scheme. It's MIT and the configs are generated from one palette
 https://github.com/eschimos/sienna
 
 Ghostty only:
-curl -fsSL --create-dirs https://sienna.iglustar.io/i/ghostty -o ~/.config/ghostty/themes/sienna
+curl -fsSL --create-dirs https://sienna.ichimlabs.com/i/ghostty -o ~/.config/ghostty/themes/sienna
 Then add `theme = sienna` to your Ghostty config.
 
 Dotfiles: <link, if public>
@@ -341,7 +341,7 @@ I use Neovim in daylight and wanted a light colorscheme that also matched everyt
 
 It covers Tree-sitter and LSP semantic token groups, plus GitSigns, Neo-tree, Telescope, which-key and indent-blankline. It also sets the :terminal ANSI colors.
 
-curl -fsSL --create-dirs https://sienna.iglustar.io/i/neovim -o ~/.config/nvim/colors/sienna.lua
+curl -fsSL --create-dirs https://sienna.ichimlabs.com/i/neovim -o ~/.config/nvim/colors/sienna.lua
 
 Then:
 
@@ -443,7 +443,7 @@ Media: 8-second capture. Drag the light/dark divider on the site.
 **8/8**
 
 ```text
-Try it in the browser: https://sienna.iglustar.io
+Try it in the browser: https://sienna.ichimlabs.com
 
 Install:
 brew install eschimos/tap/sienna
@@ -538,7 +538,7 @@ Before capturing:
 
 ### 8.1 Moving to a new domain
 
-`<new-host>` is the new domain. `<current-host>` is the one being replaced, today `sienna.iglustar.io`. The new host's DNS zone must be in the same Cloudflare account as the Worker.
+`<new-host>` is the new domain. `<current-host>` is the one being replaced, today `sienna.ichimlabs.com`. The new host's DNS zone must be in the same Cloudflare account as the Worker.
 
 `SITE_URL` controls the canonical URL in the HTML, `robots.txt`, the sitemap, OpenAPI, `llms.txt`, the MCP discovery file and the social image. **It does not create the redirect from the current host.** That needs the change in step 2.
 

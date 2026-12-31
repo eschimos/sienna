@@ -9,7 +9,7 @@
 #
 class Sienna < Formula
   desc "Warm light theme (cream + terracotta) for terminals, editors and TUIs"
-  homepage "https://sienna.iglustar.io"
+  homepage "https://sienna.ichimlabs.com"
   url "https://github.com/eschimos/sienna/archive/refs/tags/v1.1.0.tar.gz"
   sha256 "e5b63d6b7f20f34251085a327493c512fda484e5ae96562aea2da488aed7e6c3"
   license "MIT"

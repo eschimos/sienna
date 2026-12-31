@@ -6,7 +6,7 @@ import { cloudflare } from "@cloudflare/vite-plugin";
 const SITE_URL = (
   process.env.SITE_URL ||
   process.env.VITE_SITE_URL ||
-  "https://sienna.iglustar.io"
+  "https://sienna.ichimlabs.com"
 ).replace(/\/+$/, "");
 
 function siteUrlHtmlPlugin(): Plugin {

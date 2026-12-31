@@ -39,7 +39,7 @@ describe("GET /samples/:file", () => {
     },
   };
   const get = (headers: Record<string, string> = {}, file = "demo.mp4") =>
-    api.request(`https://sienna.iglustar.io/samples/${file}`, { headers }, { ASSETS } as never);
+    api.request(`https://sienna.ichimlabs.com/samples/${file}`, { headers }, { ASSETS } as never);
 
   it("answers byte ranges with 206, which Safari needs to play video", async () => {
     const cases: Array<[string, string, string]> = [

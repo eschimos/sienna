@@ -189,17 +189,17 @@ describe("Hono 4 Cloudflare Worker API", () => {
     const svg = await res.text();
     expect(svg).toContain("<svg");
     expect(svg).toContain("Sienna.");
-    expect(svg).toContain("sienna.iglustar.io");
+    expect(svg).toContain("sienna.ichimlabs.com");
 
     const legacyRedirect = await api.request("https://sienna.ichim.me/i/ghostty?h=-8&w=10");
     expect(legacyRedirect.status).toBe(301);
     expect(legacyRedirect.headers.get("Location")).toBe(
-      "https://sienna.iglustar.io/i/ghostty?h=-8&w=10"
+      "https://sienna.ichimlabs.com/i/ghostty?h=-8&w=10"
     );
 
     const legacyPostRedirect = await api.request("https://sienna.ichim.me/mcp", { method: "POST" });
     expect(legacyPostRedirect.status).toBe(308);
-    expect(legacyPostRedirect.headers.get("Location")).toBe("https://sienna.iglustar.io/mcp");
+    expect(legacyPostRedirect.headers.get("Location")).toBe("https://sienna.ichimlabs.com/mcp");
 
     const flippedOg = await api.request("/api/og.svg", {}, { SITE_URL: "https://siennatheme.com" });
     expect(await flippedOg.text()).toContain("siennatheme.com");
@@ -450,7 +450,7 @@ describe("SEO/AEO & Agent-Ready Layer (OpenAPI 3.1, llms.txt, Streamable HTTP MC
           registerTool: (tool) => registeredTools.push(tool),
         },
       },
-      "https://sienna.iglustar.io"
+      "https://sienna.ichimlabs.com"
     );
 
     expect(names).toEqual(["generate_sienna_palette", "export_terminal_theme"]);
