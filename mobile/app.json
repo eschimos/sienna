@@ -5,7 +5,7 @@
     "version": "1.1.1",
     "scheme": "sienna",
     "orientation": "portrait",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "backgroundColor": "#FAF9F5",
     "icon": "../docs/assets/sienna-app-icon-1024.png",
     "splash": {
@@ -14,8 +14,12 @@
       "backgroundColor": "#FAF9F5"
     },
     "ios": {
-      "bundleIdentifier": "io.iglustar.sienna.expo",
-      "supportsTablet": true
+      "bundleIdentifier": "be.ichim.siennastudio",
+      "supportsTablet": true,
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "io.iglustar.sienna",
@@ -25,6 +29,8 @@
       },
       "edgeToEdgeEnabled": true
     },
-    "plugins": ["expo-router"]
+    "plugins": [
+      "expo-router"
+    ]
   }
 }

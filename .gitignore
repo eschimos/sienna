@@ -18,5 +18,6 @@ app/.cloudflare/
 app/.wrangler/
 mobile/node_modules/
 mobile/.expo/
+mobile/ios/
 ios/SiennaStudio/build/
 *.log
