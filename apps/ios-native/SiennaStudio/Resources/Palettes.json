@@ -1,0 +1,1289 @@
+{
+  "version": "1.1.1",
+  "tokens": [
+    {
+      "group": "surfaces",
+      "label": "Parchment",
+      "css": "bg",
+      "swift": "background"
+    },
+    {
+      "group": "surfaces",
+      "label": "Subtle paper",
+      "css": "bg-subtle",
+      "swift": "backgroundSubtle"
+    },
+    {
+      "group": "surfaces",
+      "label": "Elevated",
+      "css": "bg-elevated",
+      "swift": "surfaceElevated"
+    },
+    {
+      "group": "surfaces",
+      "label": "Ink",
+      "css": "fg",
+      "swift": "foreground"
+    },
+    {
+      "group": "surfaces",
+      "label": "Soft ink",
+      "css": "fg-secondary",
+      "swift": "foregroundSecondary"
+    },
+    {
+      "group": "surfaces",
+      "label": "Selection",
+      "css": "selection",
+      "swift": "selection"
+    },
+    {
+      "group": "surfaces",
+      "label": "Border",
+      "css": "border",
+      "swift": "border"
+    },
+    {
+      "group": "surfaces",
+      "label": "Inactive",
+      "css": "inactive",
+      "swift": "inactive"
+    },
+    {
+      "group": "surfaces",
+      "label": "Meter",
+      "css": "meter-bg",
+      "swift": "meterBackground"
+    },
+    {
+      "group": "surfaces",
+      "label": "Indent guide",
+      "css": "indent",
+      "swift": "indent"
+    },
+    {
+      "group": "accent",
+      "label": "Terracotta",
+      "css": "accent",
+      "swift": "accent"
+    },
+    {
+      "group": "accent",
+      "label": "Hover clay",
+      "css": "accent-hover",
+      "swift": "accentHover"
+    },
+    {
+      "group": "accent",
+      "label": "Dark sienna",
+      "css": "accent-dark",
+      "swift": "accentDark"
+    },
+    {
+      "group": "accent",
+      "label": "Light wash",
+      "css": "accent-light",
+      "swift": "accentLight"
+    },
+    {
+      "group": "accent",
+      "label": "Warm clay",
+      "css": "accent-warm",
+      "swift": "accentWarm"
+    },
+    {
+      "group": "accent",
+      "label": "Cursor",
+      "css": "cursor",
+      "swift": "cursor"
+    },
+    {
+      "group": "complements",
+      "label": "Golden",
+      "css": "golden",
+      "swift": "golden"
+    },
+    {
+      "group": "complements",
+      "label": "Caramel",
+      "css": "caramel",
+      "swift": "caramel"
+    },
+    {
+      "group": "complements",
+      "label": "Sage",
+      "css": "sage",
+      "swift": "sage"
+    },
+    {
+      "group": "complements",
+      "label": "Dark sage",
+      "css": "sage-dark",
+      "swift": "sageDark"
+    },
+    {
+      "group": "complements",
+      "label": "Light sage",
+      "css": "sage-light",
+      "swift": "sageLight"
+    },
+    {
+      "group": "complements",
+      "label": "Steel",
+      "css": "steel",
+      "swift": "steel"
+    },
+    {
+      "group": "complements",
+      "label": "Dark steel",
+      "css": "steel-dark",
+      "swift": "steelDark"
+    },
+    {
+      "group": "complements",
+      "label": "Light steel",
+      "css": "steel-light",
+      "swift": "steelLight"
+    },
+    {
+      "group": "complements",
+      "label": "Warm grey",
+      "css": "warm-mid",
+      "swift": "warmMid"
+    },
+    {
+      "group": "syntax",
+      "label": "Comment",
+      "css": "comment",
+      "swift": "comment"
+    },
+    {
+      "group": "syntax",
+      "label": "String",
+      "css": "string",
+      "swift": "string"
+    },
+    {
+      "group": "syntax",
+      "label": "Keyword",
+      "css": "keyword",
+      "swift": "keyword"
+    },
+    {
+      "group": "syntax",
+      "label": "Function",
+      "css": "function",
+      "swift": "function"
+    },
+    {
+      "group": "syntax",
+      "label": "Type",
+      "css": "type",
+      "swift": "type"
+    },
+    {
+      "group": "syntax",
+      "label": "Number",
+      "css": "number",
+      "swift": "number"
+    },
+    {
+      "group": "syntax",
+      "label": "Variable",
+      "css": "variable",
+      "swift": "variable"
+    },
+    {
+      "group": "syntax",
+      "label": "Error",
+      "css": "error",
+      "swift": "error"
+    },
+    {
+      "group": "syntax",
+      "label": "Warning",
+      "css": "warning",
+      "swift": "warning"
+    },
+    {
+      "group": "syntax",
+      "label": "Info",
+      "css": "info",
+      "swift": "info"
+    },
+    {
+      "group": "syntax",
+      "label": "Added",
+      "css": "added",
+      "swift": "added"
+    },
+    {
+      "group": "syntax",
+      "label": "Added line",
+      "css": "diff-add-bg",
+      "swift": "diffAddBackground"
+    },
+    {
+      "group": "syntax",
+      "label": "Added word",
+      "css": "diff-add-emph-bg",
+      "swift": "diffAddEmphasis"
+    },
+    {
+      "group": "syntax",
+      "label": "Removed line",
+      "css": "diff-del-bg",
+      "swift": "diffDeleteBackground"
+    },
+    {
+      "group": "syntax",
+      "label": "Removed word",
+      "css": "diff-del-emph-bg",
+      "swift": "diffDeleteEmphasis"
+    },
+    {
+      "group": "syntax",
+      "label": "Changed line",
+      "css": "diff-change-bg",
+      "swift": "diffChangeBackground"
+    }
+  ],
+  "presets": [
+    {
+      "id": "canonical",
+      "label": "Burnt Sienna",
+      "note": "Canonical #FAF9F5 + #D77757",
+      "light": {
+        "colors": {
+          "bg": "#FAF9F5",
+          "bg-subtle": "#F3F0E8",
+          "bg-elevated": "#FFFFFF",
+          "fg": "#1A1A1A",
+          "fg-secondary": "#2C2C2C",
+          "selection": "#E0DDD5",
+          "border": "#D5D0C8",
+          "inactive": "#B0A99E",
+          "meter-bg": "#E8C4A8",
+          "indent": "#EDEAE2",
+          "accent": "#D77757",
+          "accent-hover": "#C06040",
+          "accent-dark": "#B85535",
+          "accent-light": "#E8C4A8",
+          "accent-warm": "#E8A87C",
+          "cursor": "#D97757",
+          "golden": "#D4A276",
+          "caramel": "#C08B5C",
+          "sage": "#8BAF80",
+          "sage-dark": "#6E9A62",
+          "sage-light": "#A8C4A0",
+          "steel": "#7A92A8",
+          "steel-dark": "#5A7490",
+          "steel-light": "#A0B0C0",
+          "warm-mid": "#C2BAB0",
+          "comment": "#8C8C8C",
+          "string": "#4A8C5C",
+          "keyword": "#7C5CC4",
+          "function": "#3D7AB5",
+          "type": "#B5873D",
+          "number": "#C15F3C",
+          "variable": "#2C2C2C",
+          "error": "#C44D4D",
+          "warning": "#C9984A",
+          "info": "#3D7AB5",
+          "added": "#4A8C5C",
+          "diff-add-bg": "#D4EEDB",
+          "diff-add-emph-bg": "#A8D8B5",
+          "diff-del-bg": "#F7D4D4",
+          "diff-del-emph-bg": "#EFAFAF",
+          "diff-change-bg": "#E8E4D0"
+        },
+        "ansi": [
+          {
+            "name": "black",
+            "role": "ink",
+            "hex": "#1A1A1A"
+          },
+          {
+            "name": "red",
+            "role": "error",
+            "hex": "#C44D4D"
+          },
+          {
+            "name": "green",
+            "role": "string",
+            "hex": "#4A8C5C"
+          },
+          {
+            "name": "yellow",
+            "role": "warning",
+            "hex": "#C9984A"
+          },
+          {
+            "name": "blue",
+            "role": "function",
+            "hex": "#3D7AB5"
+          },
+          {
+            "name": "magenta",
+            "role": "keyword",
+            "hex": "#7C5CC4"
+          },
+          {
+            "name": "cyan",
+            "role": "steel dark",
+            "hex": "#5A7490"
+          },
+          {
+            "name": "white",
+            "role": "low-intensity ink",
+            "hex": "#2C2C2C"
+          },
+          {
+            "name": "brightBlack",
+            "role": "comment",
+            "hex": "#8C8C8C"
+          },
+          {
+            "name": "brightRed",
+            "role": "terracotta",
+            "hex": "#D77757"
+          },
+          {
+            "name": "brightGreen",
+            "role": "sage dark",
+            "hex": "#6E9A62"
+          },
+          {
+            "name": "brightYellow",
+            "role": "gold / type",
+            "hex": "#B5873D"
+          },
+          {
+            "name": "brightBlue",
+            "role": "steel",
+            "hex": "#7A92A8"
+          },
+          {
+            "name": "brightMagenta",
+            "role": "dark sienna",
+            "hex": "#B85535"
+          },
+          {
+            "name": "brightCyan",
+            "role": "sage",
+            "hex": "#8BAF80"
+          },
+          {
+            "name": "brightWhite",
+            "role": "cream background",
+            "hex": "#FAF9F5"
+          }
+        ]
+      },
+      "dark": {
+        "colors": {
+          "bg": "#211813",
+          "bg-subtle": "#2E231C",
+          "bg-elevated": "#1B120D",
+          "fg": "#F6ECDF",
+          "fg-secondary": "#E4D7C6",
+          "selection": "#4A372A",
+          "border": "#4B3A2E",
+          "inactive": "#A08A76",
+          "meter-bg": "#6B3E2B",
+          "indent": "#33271F",
+          "accent": "#E08A68",
+          "accent-hover": "#EBA184",
+          "accent-dark": "#EE9F7D",
+          "accent-light": "#6B3E2B",
+          "accent-warm": "#E8A87C",
+          "cursor": "#E8926F",
+          "golden": "#DDB184",
+          "caramel": "#D2A074",
+          "sage": "#9DBF92",
+          "sage-dark": "#A6C89A",
+          "sage-light": "#B9D3B0",
+          "steel": "#93AABF",
+          "steel-dark": "#9FB5C9",
+          "steel-light": "#B4C5D5",
+          "warm-mid": "#8E7A69",
+          "comment": "#A89684",
+          "string": "#8FC99D",
+          "keyword": "#BBA4EE",
+          "function": "#8ABBE6",
+          "type": "#DFB66C",
+          "number": "#F2976F",
+          "variable": "#E4D7C6",
+          "error": "#F28F86",
+          "warning": "#E3B566",
+          "info": "#8ABBE6",
+          "added": "#8FC99D",
+          "diff-add-bg": "#25382A",
+          "diff-add-emph-bg": "#34523B",
+          "diff-del-bg": "#4A2623",
+          "diff-del-emph-bg": "#6B3430",
+          "diff-change-bg": "#413722"
+        },
+        "ansi": [
+          {
+            "name": "black",
+            "role": "umber",
+            "hex": "#3A2C23"
+          },
+          {
+            "name": "red",
+            "role": "error",
+            "hex": "#F28F86"
+          },
+          {
+            "name": "green",
+            "role": "string",
+            "hex": "#8FC99D"
+          },
+          {
+            "name": "yellow",
+            "role": "warning",
+            "hex": "#E3B566"
+          },
+          {
+            "name": "blue",
+            "role": "function",
+            "hex": "#8ABBE6"
+          },
+          {
+            "name": "magenta",
+            "role": "keyword",
+            "hex": "#BBA4EE"
+          },
+          {
+            "name": "cyan",
+            "role": "steel dark",
+            "hex": "#9FB5C9"
+          },
+          {
+            "name": "white",
+            "role": "soft cream",
+            "hex": "#E4D7C6"
+          },
+          {
+            "name": "brightBlack",
+            "role": "comment",
+            "hex": "#A89684"
+          },
+          {
+            "name": "brightRed",
+            "role": "terracotta",
+            "hex": "#E08A68"
+          },
+          {
+            "name": "brightGreen",
+            "role": "sage dark",
+            "hex": "#A6C89A"
+          },
+          {
+            "name": "brightYellow",
+            "role": "gold / type",
+            "hex": "#DFB66C"
+          },
+          {
+            "name": "brightBlue",
+            "role": "steel",
+            "hex": "#93AABF"
+          },
+          {
+            "name": "brightMagenta",
+            "role": "bright sienna",
+            "hex": "#EE9F7D"
+          },
+          {
+            "name": "brightCyan",
+            "role": "sage",
+            "hex": "#9DBF92"
+          },
+          {
+            "name": "brightWhite",
+            "role": "cream",
+            "hex": "#F6ECDF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tuscan",
+      "label": "Tuscan Clay",
+      "note": "Richer terracotta, toasted parchment",
+      "light": {
+        "colors": {
+          "bg": "#F7F5EE",
+          "bg-subtle": "#F0ECE0",
+          "bg-elevated": "#FFFFFF",
+          "fg": "#1A1A1A",
+          "fg-secondary": "#2C2C2C",
+          "selection": "#DEDACF",
+          "border": "#D4CDC3",
+          "inactive": "#B0A99E",
+          "meter-bg": "#EBB8A1",
+          "indent": "#EDEAE2",
+          "accent": "#E15E4D",
+          "accent-hover": "#CD4533",
+          "accent-dark": "#C43A29",
+          "accent-light": "#EBB8A1",
+          "accent-warm": "#ED9777",
+          "cursor": "#E35E4D",
+          "golden": "#D99971",
+          "caramel": "#C68056",
+          "sage": "#8BB17E",
+          "sage-dark": "#6E9D5F",
+          "sage-light": "#A8C4A0",
+          "steel": "#7893AA",
+          "steel-dark": "#587592",
+          "steel-light": "#A0B0C0",
+          "warm-mid": "#C2BAB0",
+          "comment": "#8C8C8C",
+          "string": "#4A8C5C",
+          "keyword": "#7C5CC4",
+          "function": "#3D7AB5",
+          "type": "#B5873D",
+          "number": "#CA4733",
+          "variable": "#2C2C2C",
+          "error": "#C44D4D",
+          "warning": "#C9984A",
+          "info": "#3D7AB5",
+          "added": "#4A8C5C",
+          "diff-add-bg": "#D4EEDB",
+          "diff-add-emph-bg": "#A8D8B5",
+          "diff-del-bg": "#F7D4D4",
+          "diff-del-emph-bg": "#EFAFAF",
+          "diff-change-bg": "#E8E4D0"
+        },
+        "ansi": [
+          {
+            "name": "black",
+            "role": "ink",
+            "hex": "#1A1A1A"
+          },
+          {
+            "name": "red",
+            "role": "error",
+            "hex": "#C44D4D"
+          },
+          {
+            "name": "green",
+            "role": "string",
+            "hex": "#4A8C5C"
+          },
+          {
+            "name": "yellow",
+            "role": "warning",
+            "hex": "#C9984A"
+          },
+          {
+            "name": "blue",
+            "role": "function",
+            "hex": "#3D7AB5"
+          },
+          {
+            "name": "magenta",
+            "role": "keyword",
+            "hex": "#7C5CC4"
+          },
+          {
+            "name": "cyan",
+            "role": "steel dark",
+            "hex": "#587592"
+          },
+          {
+            "name": "white",
+            "role": "low-intensity ink",
+            "hex": "#2C2C2C"
+          },
+          {
+            "name": "brightBlack",
+            "role": "comment",
+            "hex": "#8C8C8C"
+          },
+          {
+            "name": "brightRed",
+            "role": "terracotta",
+            "hex": "#E15E4D"
+          },
+          {
+            "name": "brightGreen",
+            "role": "sage dark",
+            "hex": "#6E9D5F"
+          },
+          {
+            "name": "brightYellow",
+            "role": "gold / type",
+            "hex": "#B5873D"
+          },
+          {
+            "name": "brightBlue",
+            "role": "steel",
+            "hex": "#7893AA"
+          },
+          {
+            "name": "brightMagenta",
+            "role": "dark sienna",
+            "hex": "#C43A29"
+          },
+          {
+            "name": "brightCyan",
+            "role": "sage",
+            "hex": "#8BB17E"
+          },
+          {
+            "name": "brightWhite",
+            "role": "cream background",
+            "hex": "#F7F5EE"
+          }
+        ]
+      },
+      "dark": {
+        "colors": {
+          "bg": "#1B130E",
+          "bg-subtle": "#291D17",
+          "bg-elevated": "#1B120D",
+          "fg": "#F6ECDF",
+          "fg-secondary": "#E4D7C6",
+          "selection": "#473225",
+          "border": "#49362A",
+          "inactive": "#A08A76",
+          "meter-bg": "#6C3125",
+          "indent": "#33271F",
+          "accent": "#E9745F",
+          "accent-hover": "#F28E7D",
+          "accent-dark": "#F58B76",
+          "accent-light": "#6C3125",
+          "accent-warm": "#ED9777",
+          "cursor": "#F07C67",
+          "golden": "#E1A980",
+          "caramel": "#D7966F",
+          "sage": "#9DC190",
+          "sage-dark": "#A6CA98",
+          "sage-light": "#B9D3B0",
+          "steel": "#92ABC0",
+          "steel-dark": "#9EB6CA",
+          "steel-light": "#B4C5D5",
+          "warm-mid": "#8E7A69",
+          "comment": "#A89684",
+          "string": "#8FC99D",
+          "keyword": "#BBA4EE",
+          "function": "#8ABBE6",
+          "type": "#DFB66C",
+          "number": "#F7826A",
+          "variable": "#E4D7C6",
+          "error": "#F28F86",
+          "warning": "#E3B566",
+          "info": "#8ABBE6",
+          "added": "#8FC99D",
+          "diff-add-bg": "#25382A",
+          "diff-add-emph-bg": "#34523B",
+          "diff-del-bg": "#4A2623",
+          "diff-del-emph-bg": "#6B3430",
+          "diff-change-bg": "#413722"
+        },
+        "ansi": [
+          {
+            "name": "black",
+            "role": "umber",
+            "hex": "#3A2C23"
+          },
+          {
+            "name": "red",
+            "role": "error",
+            "hex": "#F28F86"
+          },
+          {
+            "name": "green",
+            "role": "string",
+            "hex": "#8FC99D"
+          },
+          {
+            "name": "yellow",
+            "role": "warning",
+            "hex": "#E3B566"
+          },
+          {
+            "name": "blue",
+            "role": "function",
+            "hex": "#8ABBE6"
+          },
+          {
+            "name": "magenta",
+            "role": "keyword",
+            "hex": "#BBA4EE"
+          },
+          {
+            "name": "cyan",
+            "role": "steel dark",
+            "hex": "#9EB6CA"
+          },
+          {
+            "name": "white",
+            "role": "soft cream",
+            "hex": "#E4D7C6"
+          },
+          {
+            "name": "brightBlack",
+            "role": "comment",
+            "hex": "#A89684"
+          },
+          {
+            "name": "brightRed",
+            "role": "terracotta",
+            "hex": "#E9745F"
+          },
+          {
+            "name": "brightGreen",
+            "role": "sage dark",
+            "hex": "#A6CA98"
+          },
+          {
+            "name": "brightYellow",
+            "role": "gold / type",
+            "hex": "#DFB66C"
+          },
+          {
+            "name": "brightBlue",
+            "role": "steel",
+            "hex": "#92ABC0"
+          },
+          {
+            "name": "brightMagenta",
+            "role": "bright sienna",
+            "hex": "#F58B76"
+          },
+          {
+            "name": "brightCyan",
+            "role": "sage",
+            "hex": "#9DC190"
+          },
+          {
+            "name": "brightWhite",
+            "role": "cream",
+            "hex": "#F6ECDF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "linen",
+      "label": "Sun-Bleached Linen",
+      "note": "Airier cream, softer coral clay",
+      "light": {
+        "colors": {
+          "bg": "#FDFDFC",
+          "bg-subtle": "#F6F4EF",
+          "bg-elevated": "#FFFFFF",
+          "fg": "#1A1A1A",
+          "fg-secondary": "#2C2C2C",
+          "selection": "#E2E0DB",
+          "border": "#D6D3CD",
+          "inactive": "#B0A99E",
+          "meter-bg": "#E6CCAE",
+          "indent": "#EDEAE2",
+          "accent": "#CF865F",
+          "accent-hover": "#B6704A",
+          "accent-dark": "#A7613B",
+          "accent-light": "#E6CCAE",
+          "accent-warm": "#E4B380",
+          "cursor": "#D1875F",
+          "golden": "#D0A77A",
+          "caramel": "#BB9261",
+          "sage": "#8BAD82",
+          "sage-dark": "#6E9864",
+          "sage-light": "#A8C4A0",
+          "steel": "#7B91A7",
+          "steel-dark": "#5B738F",
+          "steel-light": "#A0B0C0",
+          "warm-mid": "#C2BAB0",
+          "comment": "#8C8C8C",
+          "string": "#4A8C5C",
+          "keyword": "#7C5CC4",
+          "function": "#3D7AB5",
+          "type": "#B5873D",
+          "number": "#BA6E43",
+          "variable": "#2C2C2C",
+          "error": "#C44D4D",
+          "warning": "#C9984A",
+          "info": "#3D7AB5",
+          "added": "#4A8C5C",
+          "diff-add-bg": "#D4EEDB",
+          "diff-add-emph-bg": "#A8D8B5",
+          "diff-del-bg": "#F7D4D4",
+          "diff-del-emph-bg": "#EFAFAF",
+          "diff-change-bg": "#E8E4D0"
+        },
+        "ansi": [
+          {
+            "name": "black",
+            "role": "ink",
+            "hex": "#1A1A1A"
+          },
+          {
+            "name": "red",
+            "role": "error",
+            "hex": "#C44D4D"
+          },
+          {
+            "name": "green",
+            "role": "string",
+            "hex": "#4A8C5C"
+          },
+          {
+            "name": "yellow",
+            "role": "warning",
+            "hex": "#C9984A"
+          },
+          {
+            "name": "blue",
+            "role": "function",
+            "hex": "#3D7AB5"
+          },
+          {
+            "name": "magenta",
+            "role": "keyword",
+            "hex": "#7C5CC4"
+          },
+          {
+            "name": "cyan",
+            "role": "steel dark",
+            "hex": "#5B738F"
+          },
+          {
+            "name": "white",
+            "role": "low-intensity ink",
+            "hex": "#2C2C2C"
+          },
+          {
+            "name": "brightBlack",
+            "role": "comment",
+            "hex": "#8C8C8C"
+          },
+          {
+            "name": "brightRed",
+            "role": "terracotta",
+            "hex": "#CF865F"
+          },
+          {
+            "name": "brightGreen",
+            "role": "sage dark",
+            "hex": "#6E9864"
+          },
+          {
+            "name": "brightYellow",
+            "role": "gold / type",
+            "hex": "#B5873D"
+          },
+          {
+            "name": "brightBlue",
+            "role": "steel",
+            "hex": "#7B91A7"
+          },
+          {
+            "name": "brightMagenta",
+            "role": "dark sienna",
+            "hex": "#A7613B"
+          },
+          {
+            "name": "brightCyan",
+            "role": "sage",
+            "hex": "#8BAD82"
+          },
+          {
+            "name": "brightWhite",
+            "role": "cream background",
+            "hex": "#FDFDFC"
+          }
+        ]
+      },
+      "dark": {
+        "colors": {
+          "bg": "#261D18",
+          "bg-subtle": "#332821",
+          "bg-elevated": "#1B120D",
+          "fg": "#F6ECDF",
+          "fg-secondary": "#E4D7C6",
+          "selection": "#4D3C2F",
+          "border": "#4D3E32",
+          "inactive": "#A08A76",
+          "meter-bg": "#6A4730",
+          "indent": "#33271F",
+          "accent": "#D9986F",
+          "accent-hover": "#E5AD8A",
+          "accent-dark": "#E8AB83",
+          "accent-light": "#6A4730",
+          "accent-warm": "#E4B380",
+          "cursor": "#E1A076",
+          "golden": "#DAB687",
+          "caramel": "#CEA678",
+          "sage": "#9DBE93",
+          "sage-dark": "#A6C79B",
+          "sage-light": "#B9D3B0",
+          "steel": "#94A9BE",
+          "steel-dark": "#A0B4C8",
+          "steel-light": "#B4C5D5",
+          "warm-mid": "#8E7A69",
+          "comment": "#A89684",
+          "string": "#8FC99D",
+          "keyword": "#BBA4EE",
+          "function": "#8ABBE6",
+          "type": "#DFB66C",
+          "number": "#EEA573",
+          "variable": "#E4D7C6",
+          "error": "#F28F86",
+          "warning": "#E3B566",
+          "info": "#8ABBE6",
+          "added": "#8FC99D",
+          "diff-add-bg": "#25382A",
+          "diff-add-emph-bg": "#34523B",
+          "diff-del-bg": "#4A2623",
+          "diff-del-emph-bg": "#6B3430",
+          "diff-change-bg": "#413722"
+        },
+        "ansi": [
+          {
+            "name": "black",
+            "role": "umber",
+            "hex": "#3A2C23"
+          },
+          {
+            "name": "red",
+            "role": "error",
+            "hex": "#F28F86"
+          },
+          {
+            "name": "green",
+            "role": "string",
+            "hex": "#8FC99D"
+          },
+          {
+            "name": "yellow",
+            "role": "warning",
+            "hex": "#E3B566"
+          },
+          {
+            "name": "blue",
+            "role": "function",
+            "hex": "#8ABBE6"
+          },
+          {
+            "name": "magenta",
+            "role": "keyword",
+            "hex": "#BBA4EE"
+          },
+          {
+            "name": "cyan",
+            "role": "steel dark",
+            "hex": "#A0B4C8"
+          },
+          {
+            "name": "white",
+            "role": "soft cream",
+            "hex": "#E4D7C6"
+          },
+          {
+            "name": "brightBlack",
+            "role": "comment",
+            "hex": "#A89684"
+          },
+          {
+            "name": "brightRed",
+            "role": "terracotta",
+            "hex": "#D9986F"
+          },
+          {
+            "name": "brightGreen",
+            "role": "sage dark",
+            "hex": "#A6C79B"
+          },
+          {
+            "name": "brightYellow",
+            "role": "gold / type",
+            "hex": "#DFB66C"
+          },
+          {
+            "name": "brightBlue",
+            "role": "steel",
+            "hex": "#94A9BE"
+          },
+          {
+            "name": "brightMagenta",
+            "role": "bright sienna",
+            "hex": "#E8AB83"
+          },
+          {
+            "name": "brightCyan",
+            "role": "sage",
+            "hex": "#9DBE93"
+          },
+          {
+            "name": "brightWhite",
+            "role": "cream",
+            "hex": "#F6ECDF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ochre",
+      "label": "Roman Ochre",
+      "note": "Golden sienna accent, crisp ink",
+      "light": {
+        "colors": {
+          "bg": "#F9F7F1",
+          "bg-subtle": "#F2EFE4",
+          "bg-elevated": "#FFFFFF",
+          "fg": "#1A1A1A",
+          "fg-secondary": "#2C2C2C",
+          "selection": "#DFDCD2",
+          "border": "#D5D0C5",
+          "inactive": "#B0A99E",
+          "meter-bg": "#EAD4A4",
+          "indent": "#EDEAE2",
+          "accent": "#DD9751",
+          "accent-hover": "#C88038",
+          "accent-dark": "#9E6226",
+          "accent-light": "#EAD4A4",
+          "accent-warm": "#EBC479",
+          "cursor": "#DF9751",
+          "golden": "#D7B173",
+          "caramel": "#C39D59",
+          "sage": "#88B07F",
+          "sage-dark": "#6B9C60",
+          "sage-light": "#A8C4A0",
+          "steel": "#7990A9",
+          "steel-dark": "#597291",
+          "steel-light": "#A0B0C0",
+          "warm-mid": "#C2BAB0",
+          "comment": "#8C8C8C",
+          "string": "#4A8C5C",
+          "keyword": "#7C5CC4",
+          "function": "#3D7AB5",
+          "type": "#B5873D",
+          "number": "#C68037",
+          "variable": "#2C2C2C",
+          "error": "#C44D4D",
+          "warning": "#C9984A",
+          "info": "#3D7AB5",
+          "added": "#4A8C5C",
+          "diff-add-bg": "#D4EEDB",
+          "diff-add-emph-bg": "#A8D8B5",
+          "diff-del-bg": "#F7D4D4",
+          "diff-del-emph-bg": "#EFAFAF",
+          "diff-change-bg": "#E8E4D0"
+        },
+        "ansi": [
+          {
+            "name": "black",
+            "role": "ink",
+            "hex": "#1A1A1A"
+          },
+          {
+            "name": "red",
+            "role": "error",
+            "hex": "#C44D4D"
+          },
+          {
+            "name": "green",
+            "role": "string",
+            "hex": "#4A8C5C"
+          },
+          {
+            "name": "yellow",
+            "role": "warning",
+            "hex": "#C9984A"
+          },
+          {
+            "name": "blue",
+            "role": "function",
+            "hex": "#3D7AB5"
+          },
+          {
+            "name": "magenta",
+            "role": "keyword",
+            "hex": "#7C5CC4"
+          },
+          {
+            "name": "cyan",
+            "role": "steel dark",
+            "hex": "#597291"
+          },
+          {
+            "name": "white",
+            "role": "low-intensity ink",
+            "hex": "#2C2C2C"
+          },
+          {
+            "name": "brightBlack",
+            "role": "comment",
+            "hex": "#8C8C8C"
+          },
+          {
+            "name": "brightRed",
+            "role": "terracotta",
+            "hex": "#DD9751"
+          },
+          {
+            "name": "brightGreen",
+            "role": "sage dark",
+            "hex": "#6B9C60"
+          },
+          {
+            "name": "brightYellow",
+            "role": "gold / type",
+            "hex": "#B5873D"
+          },
+          {
+            "name": "brightBlue",
+            "role": "steel",
+            "hex": "#7990A9"
+          },
+          {
+            "name": "brightMagenta",
+            "role": "dark sienna",
+            "hex": "#9E6226"
+          },
+          {
+            "name": "brightCyan",
+            "role": "sage",
+            "hex": "#88B07F"
+          },
+          {
+            "name": "brightWhite",
+            "role": "cream background",
+            "hex": "#F9F7F1"
+          }
+        ]
+      },
+      "dark": {
+        "colors": {
+          "bg": "#1E1611",
+          "bg-subtle": "#2C2119",
+          "bg-elevated": "#1B120D",
+          "fg": "#F6ECDF",
+          "fg-secondary": "#E4D7C6",
+          "selection": "#493627",
+          "border": "#4A3A2C",
+          "inactive": "#A08A76",
+          "meter-bg": "#6C4D28",
+          "indent": "#33271F",
+          "accent": "#E5A863",
+          "accent-hover": "#EFBB80",
+          "accent-dark": "#F2BC79",
+          "accent-light": "#6C4D28",
+          "accent-warm": "#EBC479",
+          "cursor": "#EDB16A",
+          "golden": "#DFBF82",
+          "caramel": "#D5B171",
+          "sage": "#9BC091",
+          "sage-dark": "#A4C999",
+          "sage-light": "#B9D3B0",
+          "steel": "#92A8C0",
+          "steel-dark": "#9EB3CA",
+          "steel-light": "#B4C5D5",
+          "warm-mid": "#8E7A69",
+          "comment": "#A89684",
+          "string": "#8FC99D",
+          "keyword": "#BBA4EE",
+          "function": "#8ABBE6",
+          "type": "#DFB66C",
+          "number": "#F5B86C",
+          "variable": "#E4D7C6",
+          "error": "#F28F86",
+          "warning": "#E3B566",
+          "info": "#8ABBE6",
+          "added": "#8FC99D",
+          "diff-add-bg": "#25382A",
+          "diff-add-emph-bg": "#34523B",
+          "diff-del-bg": "#4A2623",
+          "diff-del-emph-bg": "#6B3430",
+          "diff-change-bg": "#413722"
+        },
+        "ansi": [
+          {
+            "name": "black",
+            "role": "umber",
+            "hex": "#3A2C23"
+          },
+          {
+            "name": "red",
+            "role": "error",
+            "hex": "#F28F86"
+          },
+          {
+            "name": "green",
+            "role": "string",
+            "hex": "#8FC99D"
+          },
+          {
+            "name": "yellow",
+            "role": "warning",
+            "hex": "#E3B566"
+          },
+          {
+            "name": "blue",
+            "role": "function",
+            "hex": "#8ABBE6"
+          },
+          {
+            "name": "magenta",
+            "role": "keyword",
+            "hex": "#BBA4EE"
+          },
+          {
+            "name": "cyan",
+            "role": "steel dark",
+            "hex": "#9EB3CA"
+          },
+          {
+            "name": "white",
+            "role": "soft cream",
+            "hex": "#E4D7C6"
+          },
+          {
+            "name": "brightBlack",
+            "role": "comment",
+            "hex": "#A89684"
+          },
+          {
+            "name": "brightRed",
+            "role": "terracotta",
+            "hex": "#E5A863"
+          },
+          {
+            "name": "brightGreen",
+            "role": "sage dark",
+            "hex": "#A4C999"
+          },
+          {
+            "name": "brightYellow",
+            "role": "gold / type",
+            "hex": "#DFB66C"
+          },
+          {
+            "name": "brightBlue",
+            "role": "steel",
+            "hex": "#92A8C0"
+          },
+          {
+            "name": "brightMagenta",
+            "role": "bright sienna",
+            "hex": "#F2BC79"
+          },
+          {
+            "name": "brightCyan",
+            "role": "sage",
+            "hex": "#9BC091"
+          },
+          {
+            "name": "brightWhite",
+            "role": "cream",
+            "hex": "#F6ECDF"
+          }
+        ]
+      }
+    }
+  ]
+}

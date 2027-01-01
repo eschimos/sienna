@@ -123,6 +123,7 @@ sienna uninstall all                   # restores backups and preserves user-mod
   - `GET /llms.txt` — LLM-readable Markdown documentation
   - `GET /.well-known/mcp.json` & `POST /mcp` — read-only, rate-limited Streamable HTTP MCP server (`generate_sienna_palette`, `export_terminal_theme`) + browser WebMCP (`navigator.modelContext.registerTool`)
 - **Native Mobile Companions**:
+  - [`apps/ios-native/`](apps/ios-native/) — Swift 6 / SwiftUI app for iOS 26 with the four mineral presets in light and dark, a colour inspector, and CSS / SwiftUI export
   - [`ios/SiennaStudio/`](ios/SiennaStudio/) — Swift 6 / SwiftUI companion app with Pigment Lab, WCAG meter, and AirDrop export
   - [`mobile/`](mobile/) — Expo SDK 57 + React Native workspace for Android & iOS
 
