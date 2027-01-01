@@ -1,0 +1,342 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		7CA6CBAD503F44CA30D08A5A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC8A9AA0FBEB2A7DA1CA5A23 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CAA10B7A10C7830571DD13F9;
+			remoteInfo = SiennaStudio;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A9B9F6B8D2F8155EAF18BFAA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DCD39ED9D4196A3C0D6B3CAF /* SiennaStudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SiennaStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B5236187FF54B14399EC101 /* SiennaStudioTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SiennaStudioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C49F5B31E46F05D17C4CF910 /* SiennaStudio */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SiennaStudio;
+			sourceTree = "<group>";
+		};
+		ED3B10550C751B42B720734A /* SiennaStudioTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SiennaStudioTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F4A4EF10D6FCF41307F7525A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BFBFF17AD3496AF96128AF84 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F42CB248EB32C0D63DDD195A = {
+			isa = PBXGroup;
+			children = (
+				C49F5B31E46F05D17C4CF910 /* SiennaStudio */,
+				ED3B10550C751B42B720734A /* SiennaStudioTests */,
+				A9B9F6B8D2F8155EAF18BFAA /* Info.plist */,
+				85CCFD7DF2724300E25F5942 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		85CCFD7DF2724300E25F5942 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DCD39ED9D4196A3C0D6B3CAF /* SiennaStudio.app */,
+				7B5236187FF54B14399EC101 /* SiennaStudioTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CAA10B7A10C7830571DD13F9 /* SiennaStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 876ADB4B81D26FEBF8CE1580 /* SiennaStudio */;
+			buildPhases = (
+				F713BAD1F958CE54A41DD9C1 /* Sources */,
+				F4A4EF10D6FCF41307F7525A /* Frameworks */,
+				0750185F1A06415F548FD18E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C49F5B31E46F05D17C4CF910 /* SiennaStudio */,
+			);
+			name = SiennaStudio;
+			productName = SiennaStudio;
+			productReference = DCD39ED9D4196A3C0D6B3CAF /* SiennaStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		609CDA75F2901378109EEAE0 /* SiennaStudioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A525FF2AD72F68DE7904274 /* SiennaStudioTests */;
+			buildPhases = (
+				4EB5EFE9332F85586EFA229E /* Sources */,
+				BFBFF17AD3496AF96128AF84 /* Frameworks */,
+				6094104B8288440187E1BF32 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7EFF008149A99B9657ABD4EB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ED3B10550C751B42B720734A /* SiennaStudioTests */,
+			);
+			name = SiennaStudioTests;
+			productName = SiennaStudioTests;
+			productReference = 7B5236187FF54B14399EC101 /* SiennaStudioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC8A9AA0FBEB2A7DA1CA5A23 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					609CDA75F2901378109EEAE0 = {
+						TestTargetID = CAA10B7A10C7830571DD13F9;
+					};
+				};
+			};
+			buildConfigurationList = AEABB3742269AD09C2CACE3B /* Project */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F42CB248EB32C0D63DDD195A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 85CCFD7DF2724300E25F5942 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CAA10B7A10C7830571DD13F9 /* SiennaStudio */,
+				609CDA75F2901378109EEAE0 /* SiennaStudioTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0750185F1A06415F548FD18E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6094104B8288440187E1BF32 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F713BAD1F958CE54A41DD9C1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4EB5EFE9332F85586EFA229E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7EFF008149A99B9657ABD4EB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CAA10B7A10C7830571DD13F9 /* SiennaStudio */;
+			targetProxy = 7CA6CBAD503F44CA30D08A5A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05E1066EAFE6F07B4EC2C243 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64M3987PG9;
+				MARKETING_VERSION = 1.1.1;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1 $(inherited)";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		84B68E6141782909C53848B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64M3987PG9;
+				MARKETING_VERSION = 1.1.1;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A739C3EB6972F00AD6B01C6E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = be.ichim.siennastudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		F6689791914496189ED88642 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = be.ichim.siennastudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		960221D19B9D5BCA22E18D06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = be.ichim.siennastudio.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SiennaStudio.app/SiennaStudio";
+			};
+			name = Debug;
+		};
+		B594345E8D2988861DE79E22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = be.ichim.siennastudio.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SiennaStudio.app/SiennaStudio";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AEABB3742269AD09C2CACE3B /* Project */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05E1066EAFE6F07B4EC2C243 /* Debug */,
+				84B68E6141782909C53848B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		876ADB4B81D26FEBF8CE1580 /* SiennaStudio */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A739C3EB6972F00AD6B01C6E /* Debug */,
+				F6689791914496189ED88642 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A525FF2AD72F68DE7904274 /* SiennaStudioTests */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				960221D19B9D5BCA22E18D06 /* Debug */,
+				B594345E8D2988861DE79E22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DC8A9AA0FBEB2A7DA1CA5A23 /* Project object */;
+}

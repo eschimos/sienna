@@ -20,4 +20,6 @@ mobile/node_modules/
 mobile/.expo/
 mobile/ios/
 ios/SiennaStudio/build/
+apps/ios-native/build/
+apps/ios-native/**/xcuserdata/
 *.log
